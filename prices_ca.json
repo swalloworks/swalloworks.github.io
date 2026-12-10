@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-09T18:43:51.188408-05:00",
+  "updated_at": "2026-12-10T04:41:21.995570-05:00",
   "prices": {
     "AAA-P.V": {
       "name": "First Tidal Acquisition Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AAAJ-P.V": {
       "name": "AAJ Capital 3 Corp.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AAB.TO": {
       "name": "Aberdeen International Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AAG.V": {
@@ -64,7 +64,7 @@
     "ABA.V": {
       "name": "Abasca Resources Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ABBV.TO": {
@@ -130,7 +130,7 @@
     "ABXU.TO": {
       "name": "SavvyLong (2X) Barrick ETF",
       "price": 19.43,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ABXX.TO": {
@@ -142,7 +142,7 @@
     "ABZ.V": {
       "name": "AsiaBaseMetals Inc.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AC.TO": {
@@ -160,7 +160,7 @@
     "ACAP-P.V": {
       "name": "Atlas One Capital Corporation",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ACB.TO": {
@@ -172,19 +172,19 @@
     "ACD.TO": {
       "name": "Accord Financial Corp.",
       "price": 0.62,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ACDC.V": {
       "name": "AC/DC Battery Metals Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ACL.V": {
       "name": "A.C.L. Construction Ltd.",
       "price": 0.095,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ACO-X.TO": {
@@ -202,7 +202,7 @@
     "ACS.V": {
       "name": "Archon Minerals Limited",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ACT.TO": {
@@ -214,7 +214,7 @@
     "ACU.V": {
       "name": "Aurora Solar Technologies Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ACX.TO": {
@@ -226,7 +226,7 @@
     "ADAD-P.V": {
       "name": "Adagio 2 Capital Inc.",
       "price": 0.19,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ADBE.TO": {
@@ -238,7 +238,7 @@
     "ADCO.TO": {
       "name": "Adcore Inc.",
       "price": 0.135,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ADE.V": {
@@ -261,7 +261,7 @@
     },
     "ADK.V": {
       "name": "Diagnos Inc.",
-      "price": 0.265,
+      "price": 0.27,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -346,7 +346,7 @@
     "AFE.V": {
       "name": "Africa Energy Corp.",
       "price": 0.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AFM.V": {
@@ -388,7 +388,7 @@
     "AGET.V": {
       "name": "AGEDB Technology Ltd.",
       "price": 0.065,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AGF-B.TO": {
@@ -435,7 +435,7 @@
     },
     "AGX.V": {
       "name": "Silver X Mining Corp.",
-      "price": 0.475,
+      "price": 0.48,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -478,13 +478,13 @@
     "AIME-P.V": {
       "name": "AIM5 Ventures Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AIP-U.V": {
       "name": "AIP Realty Trust",
       "price": 0.35,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AIQ.TO": {
@@ -495,8 +495,8 @@
     },
     "AIR.V": {
       "name": "Clean Air Metals Inc.",
-      "price": 0.57,
-      "price_date": "2026-12-08",
+      "price": 0.56,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AIS.V": {
@@ -508,13 +508,13 @@
     "AISX.V": {
       "name": "Aisix Solutions Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AIV-P.V": {
       "name": "Apolo IV Acquisition Corp.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AIVC.V": {
@@ -538,13 +538,13 @@
     "ALAB-P.V": {
       "name": "A-Labs Capital II Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ALBT-P.V": {
       "name": "Albatros Acquisition Corporation Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ALC.TO": {
@@ -568,7 +568,7 @@
     "ALEX.V": {
       "name": "Alpha Exploration Ltd.",
       "price": 0.22,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ALFA-UN.V": {
@@ -610,7 +610,7 @@
     "ALT.V": {
       "name": "Alturas Minerals Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ALTA.V": {
@@ -622,13 +622,13 @@
     "ALTN.V": {
       "name": "Aeonian Resources Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ALTR-P.V": {
       "name": "Alterego Ventures 24 Corp.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ALTU.V": {
@@ -712,13 +712,13 @@
     "AME.V": {
       "name": "Abacus Mining & Exploration Corporation",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AMG-P.V": {
       "name": "AMG Acquisition Corp",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AMGN.TO": {
@@ -730,7 +730,7 @@
     "AMGR.TO": {
       "name": "AGF American Growth Fund",
       "price": 26.67,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AMHE.TO": {
@@ -747,7 +747,7 @@
     },
     "AMM.V": {
       "name": "Almaden Minerals Ltd.",
-      "price": 0.165,
+      "price": 0.17,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -758,21 +758,21 @@
       "price_source": "Yahoo"
     },
     "AMX.V": {
-      "name": "Amex Gold Mining Inc.",
+      "name": "Amex Exploration Inc.",
       "price": 3.84,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AMY.V": {
       "name": "RecycLiCo Battery Materials Inc.",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AMYA-P.V": {
       "name": "Amaya Big Sky Capital Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AMZH.TO": {
@@ -813,7 +813,7 @@
     },
     "ANOR.V": {
       "name": "AnorTech Inc.",
-      "price": 0.155,
+      "price": 0.16,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -826,13 +826,13 @@
     "ANTL.V": {
       "name": "Antler Gold Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AOCC-P.V": {
       "name": "Artrari One Capital Corp.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AORO.V": {
@@ -862,7 +862,7 @@
     "APL.V": {
       "name": "Appulse Corporation",
       "price": 0.27,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "APLE.TO": {
@@ -892,7 +892,7 @@
     "APN.V": {
       "name": "Altiplano Metals Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "APPS.TO": {
@@ -916,7 +916,7 @@
     "APX.V": {
       "name": "Apex Resources Inc.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AQN.TO": {
@@ -940,7 +940,7 @@
     "ARC.V": {
       "name": "ARCpoint Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ARCH.V": {
@@ -1000,13 +1000,13 @@
     "AROC-P.V": {
       "name": "Argo Opportunity Corp.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AROW-P.V": {
       "name": "Four Arrows Capital Corp.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ARTG.V": {
@@ -1048,7 +1048,7 @@
     "ASL.V": {
       "name": "Argentum Silver Corp.",
       "price": 0.095,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ASM.TO": {
@@ -1066,7 +1066,7 @@
     "AST.V": {
       "name": "Astron Connect Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ASTL.TO": {
@@ -1078,7 +1078,7 @@
     "ASTN-P.V": {
       "name": "Auston Capital Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ASTR.V": {
@@ -1108,7 +1108,7 @@
     "ATLH-P.V": {
       "name": "Atlantic Horizon Capital Corp.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ATOI.V": {
@@ -1126,7 +1126,7 @@
     "ATR-P.V": {
       "name": "Aster Acquisition Corp.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ATRL.TO": {
@@ -1143,8 +1143,8 @@
     },
     "ATSX.TO": {
       "name": "Accelerate Canadian Long Short Equity Fund",
-      "price": 45.46,
-      "price_date": "2026-12-08",
+      "price": 45.63,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ATX.TO": {
@@ -1234,7 +1234,7 @@
     "AUTO.V": {
       "name": "Agereh Technologies Inc.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AUUA.V": {
@@ -1288,7 +1288,7 @@
     "AVII-P.V": {
       "name": "Antera Ventures II Corp.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AVL.TO": {
@@ -1312,7 +1312,7 @@
     "AVR.V": {
       "name": "Avaron Mining Corp.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AVU.V": {
@@ -1336,7 +1336,7 @@
     "AWI.V": {
       "name": "Advent-AWI Holdings Inc.",
       "price": 0.47,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AWM.V": {
@@ -1348,19 +1348,19 @@
     "AWX.V": {
       "name": "Arcwest Exploration Inc.",
       "price": 0.065,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AXE.V": {
       "name": "Acceleware Ltd.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AXET-P.V": {
       "name": "Axe2 Acquisitions Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AXL.V": {
@@ -1390,7 +1390,7 @@
     "AZC-P.V": {
       "name": "A2ZCryptocap Inc.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AZEM.V": {
@@ -1401,7 +1401,7 @@
     },
     "AZM.V": {
       "name": "Azimut Exploration Inc.",
-      "price": 0.385,
+      "price": 0.39,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -1414,7 +1414,7 @@
     "AZR.V": {
       "name": "Azarga Metals Corp.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "AZS.V": {
@@ -1443,8 +1443,8 @@
     },
     "BAAA.TO": {
       "name": "Brompton Wellington Square AAA CLO ETF",
-      "price": 19.5,
-      "price_date": "2026-12-08",
+      "price": 19.49,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BAG.V": {
@@ -1492,7 +1492,7 @@
     "BAT.V": {
       "name": "Batero Gold Corp.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BAU.V": {
@@ -1522,7 +1522,7 @@
     "BBBB.TO": {
       "name": "Brompton Wellington Square Investment Grade CLO ETF",
       "price": 18.74,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BBD-A.TO": {
@@ -1552,7 +1552,7 @@
     "BCF.V": {
       "name": "Builders Capital Mortgage Corp.",
       "price": 9.82,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BCHI.TO": {
@@ -1605,20 +1605,20 @@
     },
     "BEA.V": {
       "name": "Belmont Resources Inc.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BEAR.V": {
       "name": "Big Bear Gold Corp.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BECN.V": {
       "name": "Beacn Wizardry & Magic Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BEEP.V": {
@@ -1636,12 +1636,12 @@
     "BEK-B.TO": {
       "name": "Becker Milk Company Ltd. (The)",
       "price": 12.52,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BEM.V": {
       "name": "Brasnova Energy Materials Inc.",
-      "price": 0.015,
+      "price": 0.02,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -1695,7 +1695,7 @@
     },
     "BFM.V": {
       "name": "Bedford Metals Corp.",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -1712,9 +1712,9 @@
       "price_source": "Yahoo"
     },
     "BGD.V": {
-      "name": "Bullion Gold Discoveries Corp.",
+      "name": "Bullion Gold Resources Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BGF.V": {
@@ -1749,7 +1749,7 @@
     },
     "BHS.V": {
       "name": "Bayhorse Silver Inc.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -1761,8 +1761,8 @@
     },
     "BIGT.V": {
       "name": "Big Tree Carbon Inc.",
-      "price": 0.01,
-      "price_date": "2026-12-08",
+      "price": 0.02,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BIGY.TO": {
@@ -1792,7 +1792,7 @@
     "BIRD.V": {
       "name": "Thunderbird Minerals Corp.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BITI.TO": {
@@ -1804,7 +1804,7 @@
     "BITK.V": {
       "name": "Blockchaink2 Corp.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BIVC.TO": {
@@ -1864,13 +1864,13 @@
     "BLCC-P.V": {
       "name": "Bow Lake Capital Corp.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BLCK.TO": {
       "name": "First Trust Indxx Innovative Transaction and Process ETF",
-      "price": 46.07,
-      "price_date": "2026-12-08",
+      "price": 46.25,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BLCO.TO": {
@@ -1887,7 +1887,7 @@
     },
     "BLDS.V": {
       "name": "Badlands Resources Inc.",
-      "price": 0.295,
+      "price": 0.3,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -1918,7 +1918,7 @@
     "BLTC-P.V": {
       "name": "Baltic I Acquisition Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BLU.V": {
@@ -1930,7 +1930,7 @@
     "BM.V": {
       "name": "BC Moly Ltd.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BMAX.TO": {
@@ -1969,8 +1969,8 @@
     },
     "BMW.TO": {
       "name": "BMW CDR (CAD Hedged)",
-      "price": 17.12,
-      "price_date": "2026-12-08",
+      "price": 17.03,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BN.TO": {
@@ -1981,8 +1981,8 @@
     },
     "BNC.TO": {
       "name": "Purpose Canadian Financial Income Fund",
-      "price": 41.42,
-      "price_date": "2026-12-08",
+      "price": 41.44,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BND.TO": {
@@ -1999,7 +1999,7 @@
     },
     "BNG.TO": {
       "name": "Bengal Energy Ltd.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2011,8 +2011,8 @@
     },
     "BNKL.TO": {
       "name": "Global X Enhanced Equal Weight Banks Index ETF",
-      "price": 48.97,
-      "price_date": "2026-12-08",
+      "price": 48.99,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BNKR.TO": {
@@ -2042,13 +2042,13 @@
     "BNZ.V": {
       "name": "Bonanza Mining Corporation",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BOCA.V": {
       "name": "Bocana Resources Corp.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BOFA.TO": {
@@ -2071,7 +2071,7 @@
     },
     "BOL.V": {
       "name": "Bold Ventures Inc.",
-      "price": 0.055,
+      "price": 0.06,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2083,7 +2083,7 @@
     },
     "BONE.V": {
       "name": "Boron One Holdings Inc.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2113,8 +2113,8 @@
     },
     "BPRF.TO": {
       "name": "Brompton Flaherty & Crumrine Investment Grade Preferred ETF",
-      "price": 21.29,
-      "price_date": "2026-12-08",
+      "price": 21.31,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BQE.V": {
@@ -2150,7 +2150,7 @@
     "BRCB-P.V": {
       "name": "Brachium2 Capital Corp.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BRE.TO": {
@@ -2197,19 +2197,19 @@
     },
     "BRW.V": {
       "name": "Brunswick Exploration Inc.",
-      "price": 0.175,
+      "price": 0.18,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BRY.TO": {
       "name": "Bri-Chem Corp.",
       "price": 0.23,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BSK.V": {
       "name": "Blue Sky Uranium Corp.",
-      "price": 0.0225,
+      "price": 0.02,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2288,7 +2288,7 @@
     "BTR.V": {
       "name": "BonTerra Resources Inc.",
       "price": 0.105,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BTT.V": {
@@ -2324,13 +2324,13 @@
     "BUZ-P.V": {
       "name": "Buzz Capital Inc.",
       "price": 0.24,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BUZH-P.V": {
       "name": "Buzz Capital 2 Inc.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BVA.V": {
@@ -2342,13 +2342,13 @@
     "BWLK.V": {
       "name": "Boardwalktech Software Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BWR.V": {
       "name": "BWR Exploration Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "BX.TO": {
@@ -2390,7 +2390,7 @@
     "CAC-P.V": {
       "name": "Cinaport Acquisition Corp. III",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CACB.TO": {
@@ -2438,7 +2438,7 @@
     "CAF.V": {
       "name": "Canaf Investments Inc.",
       "price": 0.34,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CAG.V": {
@@ -2479,7 +2479,7 @@
     },
     "CAI.V": {
       "name": "Capitan Investment Ltd.",
-      "price": 0.015,
+      "price": 0.02,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2515,7 +2515,7 @@
     },
     "CAMB.V": {
       "name": "Cambria Gold Mines Inc.",
-      "price": 0.455,
+      "price": 0.46,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2666,7 +2666,7 @@
     "CBA.V": {
       "name": "Champion Bear Resources Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBAL.TO": {
@@ -2677,38 +2677,38 @@
     },
     "CBAP.TO": {
       "name": "CI Balanced+ Asset Allocation ETF Fund",
-      "price": 20.35,
-      "price_date": "2026-12-08",
+      "price": 20.41,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBAR-P.V": {
       "name": "Castlebar Capital Corp.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBCX.TO": {
       "name": "CI Galaxy Blockchain Index ETF",
-      "price": 23.7,
-      "price_date": "2026-12-08",
+      "price": 23.59,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBG.V": {
       "name": "Chibougamau Independent Mines Inc.",
       "price": 0.315,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBGR.TO": {
       "name": "CI Balanced Growth Asset Allocation ETF",
       "price": 28.71,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBH.TO": {
       "name": "iShares 1-10 Year Laddered Corporate Bond Index ETF",
       "price": 17.71,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBI.V": {
@@ -2744,7 +2744,7 @@
     "CBLT.V": {
       "name": "CBLT Inc.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CBLU.V": {
@@ -2767,7 +2767,7 @@
     },
     "CBO.TO": {
       "name": "iShares 1-5 Year Laddered Corporate Bond Index ETF",
-      "price": 18.215,
+      "price": 18.22,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -2809,8 +2809,8 @@
     },
     "CCCB.TO": {
       "name": "CIBC Canadian Banks Covered Call ETF",
-      "price": 27.11,
-      "price_date": "2026-12-08",
+      "price": 27.15,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CCCM.V": {
@@ -2897,8 +2897,8 @@
     },
     "CCMI.V": {
       "name": "Canadian Critical Minerals Inc.",
-      "price": 0.02,
-      "price_date": "2026-12-08",
+      "price": 0.025,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CCMM.V": {
@@ -3054,7 +3054,7 @@
     "CELL.V": {
       "name": "Grid Battery Metals Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CEMI.TO": {
@@ -3077,7 +3077,7 @@
     },
     "CEQ.V": {
       "name": "Criterium Energy Ltd.",
-      "price": 0.145,
+      "price": 0.15,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -3108,7 +3108,7 @@
     "CES-P.V": {
       "name": "Celestial Acquisition Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CEU.TO": {
@@ -3131,7 +3131,7 @@
     },
     "CFF.TO": {
       "name": "Conifex Timber Inc.",
-      "price": 0.115,
+      "price": 0.12,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -3185,7 +3185,7 @@
     },
     "CFY.V": {
       "name": "CF Energy Corp.",
-      "price": 0.085,
+      "price": 0.09,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -3221,8 +3221,8 @@
     },
     "CGDV.TO": {
       "name": "CI Global Minimum Downside Volatility Index Fund",
-      "price": 27.35,
-      "price_date": "2026-12-08",
+      "price": 27.41,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CGG.TO": {
@@ -3233,8 +3233,8 @@
     },
     "CGHY.TO": {
       "name": "CI High Yield Bond Private Pool",
-      "price": 9.83,
-      "price_date": "2026-12-08",
+      "price": 9.85,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CGI.TO": {
@@ -3246,7 +3246,7 @@
     "CGIN.TO": {
       "name": "CI Global Investment Grade ETF",
       "price": 20.48,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CGL.TO": {
@@ -3293,8 +3293,8 @@
     },
     "CGQD-B.TO": {
       "name": "CI Global Quality Dividend Growth Index ETF",
-      "price": 25.04,
-      "price_date": "2026-12-08",
+      "price": 25.16,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CGR.TO": {
@@ -3335,8 +3335,8 @@
     },
     "CGRW.TO": {
       "name": "CIBC Balanced Growth ETF Portfolio",
-      "price": 21.54,
-      "price_date": "2026-12-08",
+      "price": 21.6,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CGX.TO": {
@@ -3358,7 +3358,7 @@
       "price_source": "Yahoo"
     },
     "CH.V": {
-      "name": "Charbone Corporation",
+      "name": "Charbone Hydrogen Corporation",
       "price": 0.1,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -3372,7 +3372,7 @@
     "CHII-P.V": {
       "name": "Chicane Capital II Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CHLT.TO": {
@@ -3402,7 +3402,7 @@
     "CHQQ.TO": {
       "name": "Global X China Hang Seng TECH Index ETF",
       "price": 10.91,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CHR.TO": {
@@ -3455,8 +3455,8 @@
     },
     "CIEM.TO": {
       "name": "CI Emerging Markets Alpha ETF",
-      "price": 26.81,
-      "price_date": "2026-12-08",
+      "price": 26.95,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CIF.TO": {
@@ -3492,7 +3492,7 @@
     "CIO.V": {
       "name": "Central Iron Ore Limited",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CITI.TO": {
@@ -3540,7 +3540,7 @@
     "CLCO.V": {
       "name": "Culico Metals Inc.",
       "price": 0.415,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CLF.TO": {
@@ -3570,11 +3570,11 @@
     "CLIP.V": {
       "name": "Clip Money Inc.",
       "price": 0.125,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CLML.TO": {
-      "name": "CI Munro Global Energy Transition Fund",
+      "name": "CI Global Climate Leaders Fund",
       "price": 44.28,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -3594,19 +3594,19 @@
     "CLUS.V": {
       "name": "Colossus Resources Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CLV.V": {
       "name": "Canoe Mining Ventures Corp.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CLZ.V": {
       "name": "Canasil Resources Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CM.TO": {
@@ -3636,7 +3636,7 @@
     "CMC.V": {
       "name": "Cielo Waste Solutions Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CMCC.TO": {
@@ -3659,20 +3659,20 @@
     },
     "CMCX.TO": {
       "name": "CI Galaxy Multi-Crypto Navigator ETF",
-      "price": 7.15,
-      "price_date": "2026-12-08",
+      "price": 7.16,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CMDO.TO": {
       "name": "CI Alternative Diversified Opportunities Fund",
       "price": 19.2,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CMEY.TO": {
       "name": "CI Marret Alternative Enhanced Yield Fund",
-      "price": 18.94,
-      "price_date": "2026-12-08",
+      "price": 18.95,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CMG.TO": {
@@ -3702,7 +3702,7 @@
     "CMIL.V": {
       "name": "Capella Minerals Limited",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CMNY.TO": {
@@ -3726,7 +3726,7 @@
     "CMU.V": {
       "name": "Comet Industries Ltd.",
       "price": 4.0,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CMVP.TO": {
@@ -3738,13 +3738,13 @@
     "CN.V": {
       "name": "Condor Resources Inc.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNAO.TO": {
       "name": "CI Alternative North American Opportunities Fund",
-      "price": 31.28,
-      "price_date": "2026-12-08",
+      "price": 31.69,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNC.V": {
@@ -3761,8 +3761,8 @@
     },
     "CNCL.TO": {
       "name": "Global X Enhanced S&P/TSX 60 Covered Call ETF",
-      "price": 23.76,
-      "price_date": "2026-12-08",
+      "price": 23.87,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNDD.TO": {
@@ -3792,7 +3792,7 @@
     "CNJ-P.V": {
       "name": "CNJ Capital Investments Inc.",
       "price": 0.46,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNL.TO": {
@@ -3803,7 +3803,7 @@
     },
     "CNO.V": {
       "name": "California Nanotechnologies Corp.",
-      "price": 0.375,
+      "price": 0.38,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -3816,13 +3816,13 @@
     "CNQE.TO": {
       "name": "Harvest CNQ Enhanced High Income Shares ETF",
       "price": 16.21,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNQU.TO": {
       "name": "SavvyLong (2X) Cdn Natural Resources ETF",
-      "price": 43.37,
-      "price_date": "2026-12-08",
+      "price": 43.9,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNR.TO": {
@@ -3840,18 +3840,18 @@
     "CNS.V": {
       "name": "Contagious Gaming Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNST-P.V": {
       "name": "Constellation Capital Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CNT.TO": {
       "name": "Century Global Commodities Corporation",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -3898,7 +3898,7 @@
       "price_source": "Yahoo"
     },
     "COIU.TO": {
-      "name": "SavvyLong (2X) COIN ETF",
+      "name": "LFG Daily (2X) COIN Long ETF",
       "price": 7.43,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -3912,7 +3912,7 @@
     "COLL-P.V": {
       "name": "Collingwood Resources Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "COMM.TO": {
@@ -3948,7 +3948,7 @@
     "COO.V": {
       "name": "Ostrom Climate Solutions Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "COP-U.TO": {
@@ -3971,7 +3971,7 @@
     },
     "COR.V": {
       "name": "Camino Minerals Corporation",
-      "price": 0.205,
+      "price": 0.21,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -4025,7 +4025,7 @@
     },
     "CPAU.V": {
       "name": "Copaur Minerals Inc.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -4091,20 +4091,20 @@
     },
     "CQHI.TO": {
       "name": "Ninepoint Canadian Natural Resources HighShares ETF",
-      "price": 13.03,
-      "price_date": "2026-12-08",
+      "price": 13.11,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CQR.V": {
       "name": "Conquest Resources Limited",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CRB.V": {
       "name": "Cariboo Rose Resources Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CRCY.TO": {
@@ -4152,7 +4152,7 @@
     "CRI.V": {
       "name": "Churchill Resources Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CRM.TO": {
@@ -4206,12 +4206,12 @@
     "CRWN.TO": {
       "name": "Crown Capital Partners Inc.",
       "price": 0.91,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CRWV.TO": {
       "name": "CoreWeave CDR (CAD Hedged)",
-      "price": 8.825,
+      "price": 8.83,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -4242,7 +4242,7 @@
     "CSCI.TO": {
       "name": "COSCIENS Biopharma Inc.",
       "price": 8.47,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CSCO.TO": {
@@ -4254,7 +4254,7 @@
     "CSG.V": {
       "name": "Cosigo Resources Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CSH-UN.TO": {
@@ -4278,19 +4278,19 @@
     "CSOC-A.V": {
       "name": "Canso Select Opportunities Corporation",
       "price": 6.0,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CSTL-P.V": {
       "name": "Castlecap Capital Inc.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CSTR.V": {
       "name": "Cryptostar Corp.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CSU.TO": {
@@ -4326,7 +4326,7 @@
     "CTA.V": {
       "name": "Centaurus Energy Inc.",
       "price": 1.77,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CTC.TO": {
@@ -4404,7 +4404,7 @@
     "CTZ.V": {
       "name": "Namsys Inc.",
       "price": 1.19,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CU.TO": {
@@ -4422,7 +4422,7 @@
     "CUCU.V": {
       "name": "Global Copper Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CUD.TO": {
@@ -4445,8 +4445,8 @@
     },
     "CUEH.TO": {
       "name": "CIBC MSCI USA Equity Index ETF (CAD Hedged)",
-      "price": 26.62,
-      "price_date": "2026-12-08",
+      "price": 26.78,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CUEI.TO": {
@@ -4458,7 +4458,7 @@
     "CUEX.V": {
       "name": "CopperEx Resources Corporation",
       "price": 0.41,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CUIG.TO": {
@@ -4506,7 +4506,7 @@
     "CVB.V": {
       "name": "Compass Gold Corporation",
       "price": 0.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CVD.TO": {
@@ -4632,7 +4632,7 @@
     "CYF.V": {
       "name": "Canyon Creek Food Company Ltd.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "CYG.V": {
@@ -4656,7 +4656,7 @@
     "CZZ.V": {
       "name": "Cleghorn Minerals Ltd.",
       "price": 0.065,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "D-UN.TO": {
@@ -4691,20 +4691,20 @@
     },
     "DAN.V": {
       "name": "Arianne Phosphate Inc.",
-      "price": 0.195,
+      "price": 0.2,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DANC.TO": {
       "name": "Desjardins Market Neutral ETF",
-      "price": 22.07,
-      "price_date": "2026-12-08",
+      "price": 22.08,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DAQ-P.V": {
       "name": "Dominus Acquisition Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DAR.V": {
@@ -4721,7 +4721,7 @@
     },
     "DAU.V": {
       "name": "Desert Gold Ventures Inc.",
-      "price": 0.115,
+      "price": 0.12,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -4758,7 +4758,7 @@
     "DCBC.TO": {
       "name": "Desjardins Canadian Corporate Bond Index ETF",
       "price": 20.71,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DCBO.TO": {
@@ -4769,8 +4769,8 @@
     },
     "DCC.TO": {
       "name": "Desjardins 1-5 year Laddered Canadian Corporate Bond Index ETF",
-      "price": 18.84,
-      "price_date": "2026-12-08",
+      "price": 18.86,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DCG.TO": {
@@ -4793,14 +4793,14 @@
     },
     "DCP.TO": {
       "name": "Desjardins Canadian Preferred Share Index ETF",
-      "price": 21.81,
-      "price_date": "2026-12-08",
+      "price": 21.78,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DCS.TO": {
       "name": "Desjardins Canadian Short Term Bond Index ETF",
-      "price": 18.9,
-      "price_date": "2026-12-08",
+      "price": 18.92,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DCU.TO": {
@@ -4812,7 +4812,7 @@
     "DCY.V": {
       "name": "Discovery-Corp Enterprises Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DDD.V": {
@@ -4829,13 +4829,13 @@
     },
     "DEAL.V": {
       "name": "Playgon Games Inc.",
-      "price": 0.005,
+      "price": 0.01,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DEC.V": {
       "name": "Decade Resources Ltd.",
-      "price": 0.065,
+      "price": 0.07,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -4847,7 +4847,7 @@
     },
     "DEF.V": {
       "name": "Defiance Silver Corp.",
-      "price": 0.085,
+      "price": 0.09,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -4860,7 +4860,7 @@
     "DELX.V": {
       "name": "DelphX Capital Markets Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DEX.V": {
@@ -4884,7 +4884,7 @@
     "DFR.V": {
       "name": "DFR Gold Inc.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DFSC.V": {
@@ -4956,7 +4956,7 @@
     "DHT-U.TO": {
       "name": "DRI Healthcare Trust",
       "price": 14.36,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DIAM.TO": {
@@ -4968,7 +4968,7 @@
     "DII-A.TO": {
       "name": "Dorel Industries Inc.",
       "price": 1.4,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DIR-UN.TO": {
@@ -4985,8 +4985,8 @@
     },
     "DISC.TO": {
       "name": "BMO Global Consumer Discretionary Hedged to CAD Index ETF",
-      "price": 45.16,
-      "price_date": "2026-12-08",
+      "price": 45.17,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DIV.TO": {
@@ -4998,13 +4998,13 @@
     "DIVS.TO": {
       "name": "Evolve Active Canadian Preferred Share Fund",
       "price": 17.47,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DLC.V": {
       "name": "DLC Holdings Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DLCG.TO": {
@@ -5021,13 +5021,13 @@
     },
     "DLR.TO": {
       "name": "Global X US Dollar Currency ETF",
-      "price": 14.515,
+      "price": 14.52,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DLTA.V": {
       "name": "Delta Resources Limited",
-      "price": 0.155,
+      "price": 0.16,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5046,7 +5046,7 @@
     "DME.V": {
       "name": "Desert Mountain Energy Corp.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DMEC.TO": {
@@ -5118,7 +5118,7 @@
     "DNO.V": {
       "name": "Dinero Ventures Ltd.",
       "price": 0.35,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DOL.TO": {
@@ -5136,7 +5136,7 @@
     "DOS.V": {
       "name": "Dios Exploration Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DPF.V": {
@@ -5160,7 +5160,7 @@
     "DRAX-P.V": {
       "name": "Draxos Capital Corp.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DRCU.TO": {
@@ -5226,7 +5226,7 @@
     "DRMU.TO": {
       "name": "Desjardins RI USA - Net-Zero Emissions Pathway ETF",
       "price": 54.58,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DRT.TO": {
@@ -5260,7 +5260,7 @@
       "price_source": "Yahoo"
     },
     "DSV.TO": {
-      "name": "Discovery Mining Ltd.",
+      "name": "Discovery Silver Corp.",
       "price": 11.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -5268,7 +5268,7 @@
     "DSY.V": {
       "name": "Destiny Media Technologies Inc.",
       "price": 0.88,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DTEA.V": {
@@ -5286,7 +5286,7 @@
     "DTWO.V": {
       "name": "D2 Lithium Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DUIG.TO": {
@@ -5333,8 +5333,8 @@
     },
     "DXBU.TO": {
       "name": "Dynamic Active U.S. Investment Grade Corporate Bond ETF",
-      "price": 20.42,
-      "price_date": "2026-12-08",
+      "price": 20.44,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DXC.TO": {
@@ -5381,8 +5381,8 @@
     },
     "DXF.TO": {
       "name": "Dynamic Active Global Financial Services ETF",
-      "price": 55.49,
-      "price_date": "2026-12-08",
+      "price": 55.65,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "DXG.TO": {
@@ -5500,7 +5500,7 @@
       "price_source": "Yahoo"
     },
     "E.TO": {
-      "name": "Evolution PowerX Corp.",
+      "name": "Enterprise Group, Inc.",
       "price": 1.24,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -5532,13 +5532,13 @@
     "EAU.V": {
       "name": "Engineer Gold Mines Ltd.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EBCD-P.V": {
       "name": "Eureka Capital Corp.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EBIT.TO": {
@@ -5562,19 +5562,19 @@
     "ECAP-P.V": {
       "name": "Endurance Capital Corp.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ECCF-P.V": {
       "name": "ECC Ventures 4 Corp.",
       "price": 0.22,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ECCV-P.V": {
       "name": "ECC Ventures 5 Corp.",
       "price": 0.125,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ECHI.TO": {
@@ -5670,18 +5670,18 @@
     "EDY.V": {
       "name": "Eddy Smart Home Solutions Ltd.",
       "price": 1.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EESH-P.V": {
       "name": "Aneesh Capital Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EFF.V": {
       "name": "1844 Resources Inc.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5718,12 +5718,12 @@
     "EGLX.TO": {
       "name": "Enthusiast Gaming Holdings Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EGM.V": {
       "name": "Engold Mines Ltd.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5735,8 +5735,8 @@
     },
     "EHE.TO": {
       "name": "CI Europe Hedged Equity Index ETF",
-      "price": 40.26,
-      "price_date": "2026-12-08",
+      "price": 40.23,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EIF.TO": {
@@ -5748,7 +5748,7 @@
     "EIRE-P.V": {
       "name": "Monaghan Capital Fund Ltd.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EK.V": {
@@ -5772,7 +5772,7 @@
     "ELC.V": {
       "name": "Elysee Development Corp.",
       "price": 0.48,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ELD.TO": {
@@ -5795,7 +5795,7 @@
     },
     "ELEF.TO": {
       "name": "Silver Elephant Mining Corp.",
-      "price": 0.275,
+      "price": 0.28,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5808,7 +5808,7 @@
     "ELM.V": {
       "name": "Element Lifestyle Retirement Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ELO.TO": {
@@ -5819,7 +5819,7 @@
     },
     "ELR.TO": {
       "name": "Eastern Platinum Limited",
-      "price": 0.185,
+      "price": 0.19,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5855,7 +5855,7 @@
     },
     "EMM.V": {
       "name": "Giyani Metals Corp.",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5891,7 +5891,7 @@
     },
     "EMR.V": {
       "name": "Emergent Metals Corp.",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5940,7 +5940,7 @@
     "ENEV.V": {
       "name": "Enerev5 Metals Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ENGH.TO": {
@@ -5958,13 +5958,13 @@
     "ENI-UN.TO": {
       "name": "Energy Income Fund",
       "price": 2.58,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ENRG.V": {
       "name": "New Energy Metals Corp.",
       "price": 0.235,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ENS.TO": {
@@ -5987,7 +5987,7 @@
     },
     "EOX.V": {
       "name": "Euromax Resources Ltd.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -5999,7 +5999,7 @@
     },
     "EPL.V": {
       "name": "Eagle Plains Resources Ltd.",
-      "price": 0.165,
+      "price": 0.17,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -6034,7 +6034,7 @@
       "price_source": "Yahoo"
     },
     "EQL.TO": {
-      "name": "CI Invesco S&P 500 Equal Weight Index ETF",
+      "name": "Invesco S&P 500 Equal Weight Index ETF",
       "price": 47.32,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -6046,7 +6046,7 @@
       "price_source": "Yahoo"
     },
     "EQLT.TO": {
-      "name": "CI S&P/TSX 60 Equal Weight Index ETF",
+      "name": "Invesco S&P/TSX 60 Equal Weight Index ETF",
       "price": 27.47,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -6072,7 +6072,7 @@
     "ERA.V": {
       "name": "Elcora Advanced Materials Corp.",
       "price": 0.25,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ERD.TO": {
@@ -6102,11 +6102,11 @@
     "ESBL.V": {
       "name": "Eshbal Functional Food Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ESG.TO": {
-      "name": "CI S&P 500 ESG Index ETF",
+      "name": "Invesco S&P 500 ESG Index ETF",
       "price": 52.78,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -6124,7 +6124,7 @@
       "price_source": "Yahoo"
     },
     "ESGC.TO": {
-      "name": "CI S&P/TSX Composite ESG Index ETF",
+      "name": "Invesco S&P/TSX Composite ESG Index ETF",
       "price": 42.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -6137,20 +6137,20 @@
     },
     "ESGF.TO": {
       "name": "BMO ESG US Corporate Bond Hedged to CAD Index ETF",
-      "price": 22.57,
-      "price_date": "2026-12-08",
+      "price": 22.6,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ESGG.TO": {
       "name": "BMO MSCI Global Selection Equity Index ETF",
-      "price": 61.61,
-      "price_date": "2026-12-08",
+      "price": 61.81,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ESGY.TO": {
       "name": "BMO MSCI USA Selection Equity Index ETF",
       "price": 71.73,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ESI.TO": {
@@ -6180,7 +6180,7 @@
     "ESPN.V": {
       "name": "Hispania Resources Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ESPX.TO": {
@@ -6192,7 +6192,7 @@
     "ESXR.V": {
       "name": "Essex Resources Corp.",
       "price": 0.115,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ET.TO": {
@@ -6269,8 +6269,8 @@
     },
     "ETP.TO": {
       "name": "First Trust Global Risk Managed Income Index ETF",
-      "price": 18.34,
-      "price_date": "2026-12-08",
+      "price": 18.35,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ETSX.TO": {
@@ -6324,7 +6324,7 @@
     "EVOC-P.V": {
       "name": "Evocati Capital Resources Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EVT.TO": {
@@ -6336,7 +6336,7 @@
     "EW.V": {
       "name": "East West Minerals Ltd.",
       "price": 0.105,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "EWK.V": {
@@ -6378,7 +6378,7 @@
     "FA.V": {
       "name": "Fountain Asset Corp.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FAIR.V": {
@@ -6414,13 +6414,13 @@
     "FAUS.TO": {
       "name": "Fidelity Advanced U.S. Equity Fund",
       "price": 28.33,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FBF.V": {
       "name": "Fab-Form Industries Ltd.",
       "price": 1.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FBGO.TO": {
@@ -6569,8 +6569,8 @@
     },
     "FCUH.TO": {
       "name": "Fidelity U.S. High Dividend Currency Neutral ETF",
-      "price": 35.69,
-      "price_date": "2026-12-08",
+      "price": 35.75,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FCUQ.TO": {
@@ -6600,7 +6600,7 @@
     "FDI.V": {
       "name": "Findev Inc.",
       "price": 0.27,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FDL.TO": {
@@ -6611,8 +6611,8 @@
     },
     "FDN.TO": {
       "name": "First Trust Dow Jones Internet ETF",
-      "price": 30.6,
-      "price_date": "2026-12-08",
+      "price": 31.26,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FDR.V": {
@@ -6647,7 +6647,7 @@
     },
     "FEO.V": {
       "name": "Oceanic Iron Ore Corp.",
-      "price": 0.475,
+      "price": 0.48,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -6660,7 +6660,7 @@
     "FEX.V": {
       "name": "Fjordland Exploration Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FF.TO": {
@@ -6678,7 +6678,7 @@
     "FFC-P.V": {
       "name": "Fife Capital Corp.",
       "price": 0.205,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FFH.TO": {
@@ -6708,7 +6708,7 @@
     "FFP.V": {
       "name": "Consolidated Firstfund Capital Corp.",
       "price": 0.3,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FFU.V": {
@@ -6797,8 +6797,8 @@
     },
     "FHQ.TO": {
       "name": "First Trust AlphaDEX U.S. Technology Sector Index ETF",
-      "price": 135.49,
-      "price_date": "2026-12-08",
+      "price": 138.07,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FHR.V": {
@@ -6810,7 +6810,7 @@
     "FHYD.V": {
       "name": "First Hydrogen Corp.",
       "price": 0.23,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FIE.TO": {
@@ -6851,20 +6851,20 @@
     },
     "FINT.TO": {
       "name": "First Trust International Capital Strength ETF",
-      "price": 36.59,
-      "price_date": "2026-12-08",
+      "price": 36.65,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FINV-P.V": {
       "name": "Faction Investment Group Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FINX.V": {
       "name": "FinEx Metals Ltd.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FISH.V": {
@@ -6887,8 +6887,8 @@
     },
     "FLCI.TO": {
       "name": "Franklin Canadian Corporate Bond Fund",
-      "price": 17.65,
-      "price_date": "2026-12-08",
+      "price": 17.66,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FLCN.V": {
@@ -6918,7 +6918,7 @@
     "FLNT.TO": {
       "name": "FLINT Corp.",
       "price": 1.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FLSD.TO": {
@@ -6984,13 +6984,13 @@
     "FMM.V": {
       "name": "Full Metal Minerals Ltd.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FMN.V": {
       "name": "Fidelity Minerals Corp.",
       "price": 0.155,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FMPB.TO": {
@@ -7014,12 +7014,12 @@
     "FMR.TO": {
       "name": "Future Mineral Resources Inc.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FMS.V": {
       "name": "Focus Graphite Inc.",
-      "price": 0.325,
+      "price": 0.33,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7044,7 +7044,7 @@
     "FONC-P.V": {
       "name": "Florence One Capital Inc.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FOOD.TO": {
@@ -7073,14 +7073,14 @@
     },
     "FOXT.V": {
       "name": "Fox Tungsten Ltd.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FP.V": {
       "name": "FP Newspapers Inc.",
       "price": 0.82,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FPC.V": {
@@ -7091,8 +7091,8 @@
     },
     "FPR.TO": {
       "name": "CI Preferred Share ETF",
-      "price": 25.98,
-      "price_date": "2026-12-08",
+      "price": 25.96,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FPX.V": {
@@ -7104,7 +7104,7 @@
     "FRAS-P.V": {
       "name": "Fraser Big Sky Capital Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FRED.V": {
@@ -7122,7 +7122,7 @@
     "FRI.V": {
       "name": "Freeport Resources Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FRNT.V": {
@@ -7140,7 +7140,7 @@
     "FRSH.V": {
       "name": "The Fresh Factory B.C. Ltd.",
       "price": 0.65,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FRU.TO": {
@@ -7163,8 +7163,8 @@
     },
     "FSF.TO": {
       "name": "CI Global Financial Sector ETF",
-      "price": 36.6,
-      "price_date": "2026-12-08",
+      "price": 36.76,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FSL.TO": {
@@ -7199,13 +7199,13 @@
     },
     "FT.TO": {
       "name": "Fortune Minerals Limited",
-      "price": 0.065,
+      "price": 0.07,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FTEC.V": {
       "name": "Fintech Select Ltd.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7218,13 +7218,13 @@
     "FTHI.TO": {
       "name": "Fidelity Tactical High Income Fund",
       "price": 11.85,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FTJ.V": {
       "name": "Fort St. James Nickel Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FTLS.TO": {
@@ -7266,7 +7266,7 @@
     "FTUR.V": {
       "name": "Future Fuels Inc.",
       "price": 0.18,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FTZ.V": {
@@ -7277,14 +7277,14 @@
     },
     "FUD.TO": {
       "name": "First Trust Value Line Dividend Index ETF (CAD-Hedged)",
-      "price": 39.8,
-      "price_date": "2026-12-08",
+      "price": 39.74,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FUN-P.V": {
       "name": "Fountainhall Capital Corp.",
       "price": 0.255,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FURY.TO": {
@@ -7296,7 +7296,7 @@
     "FUSE.V": {
       "name": "Fuse Battery Metals Inc.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FUU.V": {
@@ -7312,7 +7312,7 @@
       "price_source": "Yahoo"
     },
     "FVL.TO": {
-      "name": "Freegold Limited",
+      "name": "Freegold Ventures Limited",
       "price": 0.71,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -7320,7 +7320,7 @@
     "FWTC.V": {
       "name": "Forward Water Technologies Corp.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "FWZ.V": {
@@ -7337,13 +7337,13 @@
     },
     "FYL.V": {
       "name": "Finlay Minerals Ltd.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GAL.V": {
       "name": "Galantas Gold Corporation",
-      "price": 0.405,
+      "price": 0.41,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7355,8 +7355,8 @@
     },
     "GASD.TO": {
       "name": "SavvyShort Geared Natural Gas ETF",
-      "price": 5.33,
-      "price_date": "2026-12-08",
+      "price": 5.02,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GASU.TO": {
@@ -7386,7 +7386,7 @@
     "GBML.V": {
       "name": "Global Battery Metals Ltd.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GBSL.TO": {
@@ -7404,7 +7404,7 @@
     "GBU.V": {
       "name": "Gabriel Resources Ltd.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GBUL.TO": {
@@ -7433,7 +7433,7 @@
     },
     "GCN.V": {
       "name": "Goldcliff Resource Corporation",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7445,7 +7445,7 @@
     },
     "GCOM.V": {
       "name": "Green Shift Commodities Ltd.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7482,13 +7482,13 @@
     "GDL.TO": {
       "name": "Goodfellow Inc.",
       "price": 11.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GDP.V": {
       "name": "Golden Pursuit Resources Ltd.",
       "price": 0.3,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GDV.TO": {
@@ -7517,8 +7517,8 @@
     },
     "GEC.TO": {
       "name": "Global Education Communities Corp.",
-      "price": 0.23,
-      "price_date": "2026-12-08",
+      "price": 0.24,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GEI.TO": {
@@ -7530,19 +7530,19 @@
     "GEL.V": {
       "name": "Graphano Energy Ltd.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GEMC.V": {
       "name": "Global Energy Metals Corporation",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GEMG.V": {
       "name": "Gemdale Gold Inc.",
       "price": 1.64,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GENM.TO": {
@@ -7554,7 +7554,7 @@
     "GENX.V": {
       "name": "Genix Pharmaceuticals Corporation",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GEO.TO": {
@@ -7602,7 +7602,7 @@
     "GFOR-P.V": {
       "name": "Good2Go4 Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GFP.TO": {
@@ -7632,7 +7632,7 @@
     "GGAU.V": {
       "name": "Galactic Gold Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GGD.TO": {
@@ -7643,8 +7643,8 @@
     },
     "GGEP.TO": {
       "name": "Guardian Directed Equity Path Portfolio",
-      "price": 19.71,
-      "price_date": "2026-12-08",
+      "price": 19.8,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GGI.V": {
@@ -7673,8 +7673,8 @@
     },
     "GGPY.TO": {
       "name": "Guardian Directed Premium Yield Portfolio",
-      "price": 19.56,
-      "price_date": "2026-12-08",
+      "price": 19.67,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GGRO.TO": {
@@ -7734,7 +7734,7 @@
     "GIG.V": {
       "name": "XAU Resources Inc.",
       "price": 0.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GIGA.V": {
@@ -7781,8 +7781,8 @@
     },
     "GIUS.TO": {
       "name": "Guardian i3 U.S. Core Equity Fund",
-      "price": 42.14,
-      "price_date": "2026-12-08",
+      "price": 42.43,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GKO.V": {
@@ -7800,7 +7800,7 @@
     "GLB.V": {
       "name": "Goldbank Mining Corporation",
       "price": 0.22,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GLCC.TO": {
@@ -7818,7 +7818,7 @@
     "GLD.V": {
       "name": "Gold Finder Resources Ltd.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GLDC.V": {
@@ -7842,7 +7842,7 @@
     "GLDN.V": {
       "name": "Golden Ridge Resources Ltd.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GLDU.TO": {
@@ -7859,7 +7859,7 @@
     },
     "GLO.TO": {
       "name": "Global Atomic Corporation",
-      "price": 0.285,
+      "price": 0.29,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7883,7 +7883,7 @@
     },
     "GMV.V": {
       "name": "GMV Minerals Inc.",
-      "price": 0.125,
+      "price": 0.13,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -7908,7 +7908,7 @@
     "GOFL.V": {
       "name": "Goldflare Exploration Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GOGY.TO": {
@@ -7926,7 +7926,7 @@
     "GOK.V": {
       "name": "GINSMS Inc.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GOLD.TO": {
@@ -7938,7 +7938,7 @@
     "GOOD.V": {
       "name": "Good Gamer Entertainment Inc.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GOOG.TO": {
@@ -7974,7 +7974,7 @@
     "GPCC-P.V": {
       "name": "Green Panda Capital Corp.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GPG.V": {
@@ -8028,12 +8028,12 @@
     "GRB.V": {
       "name": "Greenbriar Sustainable Living Inc.",
       "price": 0.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GRC.TO": {
       "name": "Gold Springs Resource Corp.",
-      "price": 0.055,
+      "price": 0.06,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8045,7 +8045,7 @@
     },
     "GRD.V": {
       "name": "Grounded Lithium Corp.",
-      "price": 0.015,
+      "price": 0.02,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8062,9 +8062,9 @@
       "price_source": "Yahoo"
     },
     "GRG.V": {
-      "name": "GRG Resources Corp.",
+      "name": "Golden Arrow Resources Corporation",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GRGD.TO": {
@@ -8076,7 +8076,7 @@
     "GRI.V": {
       "name": "Galore Resources Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GRID.TO": {
@@ -8147,7 +8147,7 @@
     },
     "GSI.V": {
       "name": "Gatekeeper Systems Inc.",
-      "price": 1.625,
+      "price": 1.63,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8159,7 +8159,7 @@
     },
     "GSP.V": {
       "name": "Gensource Potash Corporation",
-      "price": 0.105,
+      "price": 0.11,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8184,7 +8184,7 @@
     "GST.V": {
       "name": "Gold Strategy Inc.",
       "price": 1.33,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GSTM.V": {
@@ -8244,7 +8244,7 @@
     "GUN.V": {
       "name": "Gunpoint Exploration Ltd.",
       "price": 0.62,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GURU.TO": {
@@ -8256,12 +8256,12 @@
     "GUTB-U.TO": {
       "name": "Guardian Ultra-Short U.S. T-Bill Fund",
       "price": 50.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GVC.TO": {
       "name": "Glacier Media Inc.",
-      "price": 0.345,
+      "price": 0.35,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8286,7 +8286,7 @@
     "GX.V": {
       "name": "Guardian Exploration Inc.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "GXY-P.V": {
@@ -8345,8 +8345,8 @@
     },
     "HALO.TO": {
       "name": "Russell Investments Fallen Angels ETF",
-      "price": 18.11,
-      "price_date": "2026-12-08",
+      "price": 18.09,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HAM.V": {
@@ -8364,7 +8364,7 @@
     "HANS.V": {
       "name": "Hanstone Gold Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HAR.V": {
@@ -8388,13 +8388,13 @@
     "HAW-P.V": {
       "name": "HAW Capital 2 Corp.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HAWK.V": {
       "name": "Hawkeye Gold & Diamond Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HAY.V": {
@@ -8429,8 +8429,8 @@
     },
     "HBDV.TO": {
       "name": "Humilis North American Dividend Growth ETF",
-      "price": 22.3,
-      "price_date": "2026-12-08",
+      "price": 22.42,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HBF.TO": {
@@ -8489,8 +8489,8 @@
     },
     "HBOP.TO": {
       "name": "Humilis Fundamental Opportunities ETF",
-      "price": 22.95,
-      "price_date": "2026-12-08",
+      "price": 23.07,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HBP.TO": {
@@ -8538,7 +8538,7 @@
     "HCO-P.V": {
       "name": "Hansco Capital Corp.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HCON.TO": {
@@ -8561,8 +8561,8 @@
     },
     "HDGE.TO": {
       "name": "Accelerate Absolute Return Fund",
-      "price": 27.02,
-      "price_date": "2026-12-08",
+      "price": 27.01,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HDIF.TO": {
@@ -8592,7 +8592,7 @@
     "HELI.V": {
       "name": "First Helium Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HEM.V": {
@@ -8634,13 +8634,13 @@
     "HFC.V": {
       "name": "Hampton Financial Corporation",
       "price": 0.2,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HFG.TO": {
       "name": "Hamilton Global Financials ETF",
-      "price": 34.61,
-      "price_date": "2026-12-08",
+      "price": 34.75,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HFIN.TO": {
@@ -8652,7 +8652,7 @@
     "HFN.TO": {
       "name": "HAMILTON CHAMPIONS TM Canadian Financials Index ETF",
       "price": 24.19,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HFPC-U.TO": {
@@ -8820,7 +8820,7 @@
     "HMCC-P.V": {
       "name": "High Mountain 2 Capital Corporation",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HME.V": {
@@ -8849,8 +8849,8 @@
     },
     "HMP.TO": {
       "name": "Global X Active Canadian Municipal Bond ETF",
-      "price": 9.61,
-      "price_date": "2026-12-08",
+      "price": 9.62,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HMR.V": {
@@ -8862,7 +8862,7 @@
     "HMT.V": {
       "name": "Halmont Properties Corporation",
       "price": 1.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HND.TO": {
@@ -8880,12 +8880,12 @@
     "HO-P.V": {
       "name": "H2 Ventures 1 Inc.",
       "price": 0.095,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HOD.TO": {
       "name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
-      "price": 17.595,
+      "price": 17.6,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8908,7 +8908,7 @@
       "price_source": "Yahoo"
     },
     "HON.TO": {
-      "name": "Honeywell Technologies CDR (CAD Hedged)",
+      "name": "Honeywell CDR (CAD Hedged)",
       "price": 13.21,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -8927,7 +8927,7 @@
     },
     "HOU.TO": {
       "name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
-      "price": 21.375,
+      "price": 21.38,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -8951,7 +8951,7 @@
     },
     "HPQ.V": {
       "name": "HPQ Silicon Inc.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -9006,7 +9006,7 @@
     "HRC-P.V": {
       "name": "Hoshi Resource Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HRIF.TO": {
@@ -9041,8 +9041,8 @@
     },
     "HSTR.V": {
       "name": "Heliostar Metals Ltd.",
-      "price": 2.47,
-      "price_date": "2026-12-08",
+      "price": 2.72,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HSUV-U.TO": {
@@ -9077,7 +9077,7 @@
     },
     "HUC.TO": {
       "name": "Global X Crude Oil ETF",
-      "price": 25.055,
+      "price": 25.06,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -9095,8 +9095,8 @@
     },
     "HUM.TO": {
       "name": "Hamilton U.S. Mid-Cap Financials ETF",
-      "price": 36.59,
-      "price_date": "2026-12-08",
+      "price": 36.68,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HUN.TO": {
@@ -9143,7 +9143,7 @@
     },
     "HVG.V": {
       "name": "Harvest Gold Corp.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -9174,7 +9174,7 @@
     "HWY.V": {
       "name": "Highway 50 Gold Corp.",
       "price": 0.35,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "HXCN.TO": {
@@ -9264,13 +9264,13 @@
     "IB.V": {
       "name": "IBC Advanced Alloys Corp.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IBAT.V": {
       "name": "International Battery Metals Ltd.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IBM.TO": {
@@ -9286,9 +9286,9 @@
       "price_source": "Yahoo"
     },
     "ICAE.TO": {
-      "name": "CI S&P/TSX Canadian Dividend Aristocrats ESG Index ETF",
-      "price": 31.45,
-      "price_date": "2026-12-08",
+      "name": "Invesco S&P/TSX Canadian Dividend Aristocrats ESG Index ETF",
+      "price": 31.51,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ICCB.TO": {
@@ -9330,19 +9330,19 @@
     "ICRS.V": {
       "name": "Icarus Capital Corp.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ICWY-P.V": {
       "name": "ICWHY Capital Ventures Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ID.V": {
       "name": "Secure Blockchain Development Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IDEF-B.TO": {
@@ -9366,7 +9366,7 @@
     "IDL.V": {
       "name": "Imaging Dynamics Company Ltd.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IE.TO": {
@@ -9378,7 +9378,7 @@
     "IEI.V": {
       "name": "Imperial Equities Inc.",
       "price": 4.25,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IFA.TO": {
@@ -9408,13 +9408,13 @@
     "IFR.V": {
       "name": "International Frontier Resources Corporation",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IFRF.TO": {
       "name": "IA Clarington Loomis Floating Rate Income Fund",
       "price": 7.4,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IGAF.TO": {
@@ -9437,8 +9437,8 @@
     },
     "IGCF.TO": {
       "name": "PIMCO Investment Grade Credit Fund (Canada)",
-      "price": 15.49,
-      "price_date": "2026-12-08",
+      "price": 15.5,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IGEO.TO": {
@@ -9448,7 +9448,7 @@
       "price_source": "Yahoo"
     },
     "IGET.TO": {
-      "name": "CI Morningstar Global Energy Transition Index ETF",
+      "name": "Invesco Morningstar Global Energy Transition Index ETF",
       "price": 20.88,
       "price_date": "2026-12-08",
       "price_source": "Yahoo"
@@ -9466,13 +9466,13 @@
       "price_source": "Yahoo"
     },
     "IIAE.TO": {
-      "name": "CI S&P International Developed Dividend Aristocrats ESG Index ETF",
+      "name": "Invesco S&P International Developed Dividend Aristocrats ESG Index ETF",
       "price": 33.37,
       "price_date": "2026-12-08",
       "price_source": "Yahoo"
     },
     "IICE.TO": {
-      "name": "CI S&P International Developed ESG Index ETF",
+      "name": "Invesco S&P International Developed ESG Index ETF",
       "price": 27.04,
       "price_date": "2026-12-08",
       "price_source": "Yahoo"
@@ -9484,7 +9484,7 @@
       "price_source": "Yahoo"
     },
     "IIMF.TO": {
-      "name": "CI Invesco International Developed Multifactor Index ETF",
+      "name": "Invesco International Developed Dynamic-Multifactor Index ETF",
       "price": 29.46,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -9504,7 +9504,7 @@
     "ILI.V": {
       "name": "Imagine Lithium Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ILLM.TO": {
@@ -9540,7 +9540,7 @@
     "IMM.V": {
       "name": "International Metals Mining Corp.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IMO.TO": {
@@ -9558,23 +9558,23 @@
     "IMPT.V": {
       "name": "Impact Development Group Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IMR.V": {
       "name": "iMetal Resources Inc.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IN.V": {
       "name": "Infield Minerals Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "INAI.TO": {
-      "name": "CI Morningstar Global Next Gen AI Index ETF",
+      "name": "Invesco Morningstar Global Next Gen AI Index ETF",
       "price": 43.52,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -9600,13 +9600,13 @@
     "INFI.V": {
       "name": "Infinitum Copper Corp.",
       "price": 0.135,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "INFM.V": {
       "name": "Infinico Metals Corp.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "INFR.TO": {
@@ -9641,8 +9641,8 @@
     },
     "INOC.TO": {
       "name": "Global X Inovestor Canadian Equity Index ETF",
-      "price": 20.14,
-      "price_date": "2026-12-08",
+      "price": 20.08,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "INTC.TO": {
@@ -9672,7 +9672,7 @@
     "INX.V": {
       "name": "Intouch Insight Ltd.",
       "price": 0.32,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "INXS.V": {
@@ -9684,7 +9684,7 @@
     "IOT.V": {
       "name": "Innovotech Inc.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IPCO.TO": {
@@ -9696,7 +9696,7 @@
     "IPD.V": {
       "name": "International Parkside Products Inc.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IPO.TO": {
@@ -9714,7 +9714,7 @@
     "IQ.V": {
       "name": "AirIQ Inc.",
       "price": 0.39,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IQD.TO": {
@@ -9726,13 +9726,13 @@
     "IRI.V": {
       "name": "IEMR Resources Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IRO.V": {
       "name": "Inter-Rock Minerals Inc.",
       "price": 1.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IRR.V": {
@@ -9756,7 +9756,7 @@
     "ISGI.V": {
       "name": "Insuraguest Technologies Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ISIF.TO": {
@@ -9785,8 +9785,8 @@
     },
     "ITIN.TO": {
       "name": "IA Clarington Thematic Innovation Class",
-      "price": 10.59,
-      "price_date": "2026-12-08",
+      "price": 10.66,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ITR.V": {
@@ -9796,21 +9796,21 @@
       "price_source": "Yahoo"
     },
     "IUAE.TO": {
-      "name": "CI S&P US Dividend Aristocrats ESG Index ETF",
-      "price": 29.03,
-      "price_date": "2026-12-08",
+      "name": "Invesco S&P US Dividend Aristocrats ESG Index ETF",
+      "price": 29.04,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IUFR-U.TO": {
-      "name": "CI US Treasury Floating Rate Note Index ETF (USD)",
+      "name": "Invesco US Treasury Floating Rate Note Index ETF (USD)",
       "price": 20.2,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IUMF.TO": {
-      "name": "CI Invesco Russell 1000 Multifactor Index ETF",
-      "price": 29.73,
-      "price_date": "2026-12-08",
+      "name": "Invesco Russell 1000 Dynamic-Multifactor Index ETF",
+      "price": 29.92,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IVN.TO": {
@@ -9822,12 +9822,12 @@
     "IVQ.TO": {
       "name": "Invesque Inc.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "IVS.V": {
       "name": "Inventus Mining Corp.",
-      "price": 0.195,
+      "price": 0.2,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -9852,19 +9852,19 @@
     "IZZ.V": {
       "name": "International Prospect Ventures Ltd.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JAB-P.V": {
       "name": "Jabbo Capital Corp.",
       "price": 0.29,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JADE.V": {
       "name": "Jade Leader Corp.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JAG.TO": {
@@ -9899,26 +9899,26 @@
     },
     "JCOR.TO": {
       "name": "JPMorgan US Core Active ETF",
-      "price": 29.68,
-      "price_date": "2026-12-08",
+      "price": 29.69,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JDN.V": {
       "name": "Jayden Resources Inc.",
       "price": 0.24,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JEC.V": {
       "name": "Jura Energy Corporation",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JEPH.TO": {
       "name": "JPMorgan US Equity Premium Income Active ETF - CAD Hedged",
-      "price": 24.49,
-      "price_date": "2026-12-08",
+      "price": 24.53,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JEPI.TO": {
@@ -9936,7 +9936,7 @@
     "JES-P.V": {
       "name": "Jesmond Capital Ltd.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JEV.V": {
@@ -9971,8 +9971,8 @@
     },
     "JIDE.TO": {
       "name": "JPMorgan International Developed Equity Active ETF",
-      "price": 43.33,
-      "price_date": "2026-12-08",
+      "price": 43.4,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JJ.V": {
@@ -9984,7 +9984,7 @@
     "JJJJ.V": {
       "name": "J4 Ventures Resources Corp.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JNJ.TO": {
@@ -9995,8 +9995,8 @@
     },
     "JNJY.TO": {
       "name": "Harvest JnJ Enhanced High Income Shares ETF",
-      "price": 14.68,
-      "price_date": "2026-12-08",
+      "price": 14.58,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JOJO-P.V": {
@@ -10037,20 +10037,20 @@
     },
     "JPST.TO": {
       "name": "JPMorgan US Ultra-Short Income Active ETF",
-      "price": 24.43,
-      "price_date": "2026-12-08",
+      "price": 24.42,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JSPX.V": {
       "name": "JasperX Technologies Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JTC.V": {
       "name": "Jemtec Inc.",
       "price": 1.27,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JTWO.V": {
@@ -10074,7 +10074,7 @@
     "JVR-P.V": {
       "name": "JVR Ventures Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "JWEL.TO": {
@@ -10098,7 +10098,7 @@
     "KALM-P.V": {
       "name": "Kalma Capital Corp.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KALO.V": {
@@ -10110,7 +10110,7 @@
     "KAPA.V": {
       "name": "Kapa Gold Inc.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KBL.TO": {
@@ -10122,7 +10122,7 @@
     "KBRA.V": {
       "name": "Kubera Gold Corp.",
       "price": 0.16,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KC.V": {
@@ -10146,7 +10146,7 @@
     "KDA.V": {
       "name": "KDA Group Inc.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KDK.V": {
@@ -10170,7 +10170,7 @@
     "KEEK.V": {
       "name": "KEEK Social Inc.",
       "price": 0.74,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KEEL.TO": {
@@ -10205,14 +10205,14 @@
     },
     "KG.V": {
       "name": "Klondike Gold Corp.",
-      "price": 0.145,
+      "price": 0.15,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KGC.V": {
       "name": "Kestrel Gold Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KGHI.TO": {
@@ -10230,7 +10230,7 @@
     "KIB.V": {
       "name": "Kiboko Gold Inc.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KILO.TO": {
@@ -10242,7 +10242,7 @@
     "KIP.V": {
       "name": "Kiplin Metals Inc.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KIRO.V": {
@@ -10260,7 +10260,7 @@
     "KKL-P.V": {
       "name": "Kelly Ventures Ltd.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KKR.TO": {
@@ -10289,7 +10289,7 @@
     },
     "KLS.TO": {
       "name": "Kelso Technologies Inc.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10319,7 +10319,7 @@
     },
     "KNGG.TO": {
       "name": "Brompton Global Cash Flow Kings ETF",
-      "price": 11.345,
+      "price": 11.35,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10331,8 +10331,8 @@
     },
     "KNGX.TO": {
       "name": "Brompton International Cash Flow Kings ETF",
-      "price": 14.61,
-      "price_date": "2026-12-08",
+      "price": 14.62,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KNOX.V": {
@@ -10350,19 +10350,19 @@
     "KORE.V": {
       "name": "Kore Mining Ltd.",
       "price": 0.11,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KOVO.V": {
       "name": "Kovo+ Holdings Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KPEN-P.V": {
       "name": "KP3993 Resources Inc.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KPT.TO": {
@@ -10379,7 +10379,7 @@
     },
     "KRN.TO": {
       "name": "Karnalyte Resources Inc.",
-      "price": 0.225,
+      "price": 0.23,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10392,7 +10392,7 @@
     "KS.V": {
       "name": "Klondike Silver Corp.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KSM.V": {
@@ -10401,7 +10401,7 @@
     },
     "KTN.V": {
       "name": "Kootenay Silver Inc.",
-      "price": 0.795,
+      "price": 0.8,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10414,13 +10414,13 @@
     "KTRI.V": {
       "name": "Kootenay Resources Inc.",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KUAI-P.V": {
       "name": "Kua Investments Inc.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "KXS.TO": {
@@ -10444,7 +10444,7 @@
     "LAB.V": {
       "name": "Labrador Gold Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LABS.TO": {
@@ -10462,7 +10462,7 @@
     "LAF.V": {
       "name": "Lithium Africa Corp.",
       "price": 0.98,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LALI.V": {
@@ -10498,7 +10498,7 @@
     "LBI.V": {
       "name": "Lions Bay Capital Inc.",
       "price": 0.32,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LBIT.TO": {
@@ -10521,7 +10521,7 @@
     },
     "LCE.V": {
       "name": "Century Lithium Corp.",
-      "price": 0.145,
+      "price": 0.15,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10545,8 +10545,8 @@
     },
     "LEAD.TO": {
       "name": "Evolve Future Leadership Fund",
-      "price": 19.95,
-      "price_date": "2026-12-08",
+      "price": 20.18,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LEAP.V": {
@@ -10576,7 +10576,7 @@
     "LFC-P.V": {
       "name": "Left Field Capital Corp.",
       "price": 0.265,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LFE.TO": {
@@ -10654,7 +10654,7 @@
     "LILL-P.V": {
       "name": "Little Fish Acquisition I Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LIO.V": {
@@ -10767,8 +10767,8 @@
     },
     "LONG.TO": {
       "name": "CI Global Longevity Economy Fund",
-      "price": 43.09,
-      "price_date": "2026-12-08",
+      "price": 43.36,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LORD.V": {
@@ -10780,7 +10780,7 @@
     "LORL.TO": {
       "name": "L’Oréal CDR (CAD Hedged)",
       "price": 29.85,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LOT.V": {
@@ -10810,7 +10810,7 @@
     "LPS.V": {
       "name": "Legend Power Systems Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LQWD.V": {
@@ -10869,7 +10869,7 @@
     },
     "LTV.V": {
       "name": "LeoNovus Inc.",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10881,7 +10881,7 @@
     },
     "LUC.TO": {
       "name": "Lucara Diamond Corp.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -10924,7 +10924,7 @@
     "LUXR.V": {
       "name": "Luxor Metals Ltd.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LVG.V": {
@@ -10948,7 +10948,7 @@
     "LWR.V": {
       "name": "Lake Winn Resources Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LXE.V": {
@@ -10965,20 +10965,20 @@
     },
     "LYCT.TO": {
       "name": "Lysander-Canso Corporate Treasury ActivETF",
-      "price": 10.47,
-      "price_date": "2026-12-08",
+      "price": 10.46,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LYFR.TO": {
       "name": "Lysander-Canso Floating Rate ActivETF",
       "price": 10.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "LYUV-U.TO": {
       "name": "Lysander-Canso U.S. Corporate Value Bond Fund",
-      "price": 9.61,
-      "price_date": "2026-12-08",
+      "price": 9.62,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MA.TO": {
@@ -11001,20 +11001,20 @@
     },
     "MAEC.TO": {
       "name": "Middlefield ActivEnergy Dividend Class",
-      "price": 10.61,
-      "price_date": "2026-12-08",
+      "price": 10.7,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MAGV.TO": {
       "name": "Mackenzie Global Value ETF",
-      "price": 21.87,
-      "price_date": "2026-12-08",
+      "price": 21.85,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MAH.V": {
       "name": "Marksmen Energy Inc.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MAI.TO": {
@@ -11044,13 +11044,13 @@
     "MAN-P.V": {
       "name": "Mandala Capital Inc.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MAND-P.V": {
       "name": "Mandeville Ventures Inc.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MANU.V": {
@@ -11062,7 +11062,7 @@
     "MAP.V": {
       "name": "Maple Peak Investments Inc.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MAPS.V": {
@@ -11074,7 +11074,7 @@
     "MAR-UN.V": {
       "name": "Marwest Apartment Real Estate Investment Trust",
       "price": 0.78,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MARI.TO": {
@@ -11085,14 +11085,14 @@
     },
     "MART.TO": {
       "name": "Global X Equal Weight Canadian Groceries & Staples Index ETF",
-      "price": 26.04,
-      "price_date": "2026-12-08",
+      "price": 26.02,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MASS.V": {
       "name": "Masivo Silver Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MATA.V": {
@@ -11104,7 +11104,7 @@
     "MATE.V": {
       "name": "Blockmate Ventures Inc.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MATR.TO": {
@@ -11134,13 +11134,13 @@
     "MAX.V": {
       "name": "MAX Resource Corp.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MAYB-F.TO": {
       "name": "First Trust Vest U.S. Equity Buffer ETF - May",
-      "price": 50.09,
-      "price_date": "2026-12-08",
+      "price": 50.32,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MBAL.TO": {
@@ -11175,7 +11175,7 @@
     },
     "MBX.TO": {
       "name": "Microbix Biosystems Inc.",
-      "price": 0.295,
+      "price": 0.3,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -11212,7 +11212,7 @@
     "MCCP-P.V": {
       "name": "Michichi Capital Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MCD.TO": {
@@ -11223,8 +11223,8 @@
     },
     "MCF.V": {
       "name": "MCF Energy Ltd.",
-      "price": 0.01,
-      "price_date": "2026-12-08",
+      "price": 0.005,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MCI.V": {
@@ -11248,7 +11248,7 @@
     "MCM-A.V": {
       "name": "Matachewan Consolidated Mines, Limited",
       "price": 0.23,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MCON.TO": {
@@ -11284,7 +11284,7 @@
     "MCT-P.V": {
       "name": "M3 Capital Corp.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MCYC.TO": {
@@ -11319,8 +11319,8 @@
     },
     "MDIF.TO": {
       "name": "Manulife Dividend Income Fund",
-      "price": 30.17,
-      "price_date": "2026-12-08",
+      "price": 30.33,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MDIV.TO": {
@@ -11332,13 +11332,13 @@
     "MDK-P.V": {
       "name": "MDK Acquisition Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MDM.V": {
       "name": "Madoro Metals Corp.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MDNA.TO": {
@@ -11378,7 +11378,7 @@
     "MEGO-P.V": {
       "name": "Amego Capital Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MEK.V": {
@@ -11426,7 +11426,7 @@
     "MET.V": {
       "name": "Metalore Resources Limited",
       "price": 2.3,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "META.TO": {
@@ -11448,9 +11448,9 @@
       "price_source": "Yahoo"
     },
     "MFA-P.V": {
-      "name": "Mayfair Acquisition Corp.",
+      "name": "Mayfair Acquisition Corporation",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MFC.TO": {
@@ -11593,8 +11593,8 @@
     },
     "MIDB.TO": {
       "name": "Evolve Enhanced Yield Mid Term Bond Fund",
-      "price": 16.64,
-      "price_date": "2026-12-08",
+      "price": 16.57,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MILE.V": {
@@ -11617,20 +11617,20 @@
     },
     "MINF.TO": {
       "name": "Middlefield Global Infrastructure Dividend ETF",
-      "price": 11.45,
-      "price_date": "2026-12-08",
+      "price": 11.48,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MINK.V": {
       "name": "Mink Ventures Corporation",
       "price": 0.065,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MINT.TO": {
       "name": "Manulife Multifactor Developed International Index ETF",
-      "price": 48.44,
-      "price_date": "2026-12-08",
+      "price": 48.43,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MIPC.TO": {
@@ -11648,17 +11648,17 @@
     "MIR.V": {
       "name": "MedMira Inc.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MIVG.TO": {
       "name": "Mackenzie Ivy Global Equity ETF",
-      "price": 43.75,
-      "price_date": "2026-12-08",
+      "price": 43.8,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MIVO.V": {
-      "name": "Miivo AI Inc",
+      "name": "Miivo Holdings Corp.",
       "price": 0.4,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -11671,14 +11671,14 @@
     },
     "MJS.V": {
       "name": "Majestic Gold Corp.",
-      "price": 0.0725,
+      "price": 0.07,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MKA.V": {
-      "name": "Mkango Magnetic Materials Limited",
+      "name": "Mkango Resources Ltd.",
       "price": 0.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MKB.TO": {
@@ -11768,13 +11768,13 @@
     "MMM.V": {
       "name": "Minco Capital Corp.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MMMM.TO": {
       "name": "3M CDR (CAD Hedged)",
-      "price": 29.55,
-      "price_date": "2026-12-08",
+      "price": 29.67,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MMP-UN.TO": {
@@ -11786,7 +11786,7 @@
     "MMX.V": {
       "name": "Mustang Minerals Limited",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MMY.V": {
@@ -11804,7 +11804,7 @@
     "MNLX.V": {
       "name": "Miniluxe Holding Corp.",
       "price": 0.4,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MNO.TO": {
@@ -11839,8 +11839,8 @@
     },
     "MNXT.TO": {
       "name": "Mackenzie Bluewater Next Gen Growth ETF",
-      "price": 23.11,
-      "price_date": "2026-12-08",
+      "price": 23.06,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MNY.TO": {
@@ -11876,13 +11876,13 @@
     "MON.V": {
       "name": "Montero Mining and Exploration Ltd.",
       "price": 0.365,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MONA-P.V": {
       "name": "Monarch West Ventures Inc.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MONY-P.V": {
@@ -11911,7 +11911,7 @@
     },
     "MOX.V": {
       "name": "Morien Resources Corp.",
-      "price": 0.185,
+      "price": 0.19,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -11924,19 +11924,19 @@
     "MPC.TO": {
       "name": "Madison Pacific Properties Inc.",
       "price": 4.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MPH.V": {
       "name": "Medicure Inc.",
-      "price": 3.96,
-      "price_date": "2026-12-08",
+      "price": 3.99,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MPV-P.V": {
       "name": "Matchpoint Ventures Corp.",
       "price": 0.23,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MPY.TO": {
@@ -11984,7 +11984,7 @@
     "MRKI-P.V": {
       "name": "Meraki Acquisition One, Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MRU.TO": {
@@ -12014,7 +12014,7 @@
     "MRZL.V": {
       "name": "Mont Royal Resources Limited.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MS.TO": {
@@ -12031,8 +12031,8 @@
     },
     "MSBP.TO": {
       "name": "Middlefield Short Duration Bond Plus ETF",
-      "price": 9.85,
-      "price_date": "2026-12-08",
+      "price": 9.86,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MSC.V": {
@@ -12068,7 +12068,7 @@
     "MSG.V": {
       "name": "Mithril Silver and Gold Limited",
       "price": 0.16,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MSHE.TO": {
@@ -12080,7 +12080,7 @@
     "MSR.V": {
       "name": "Minsud Resources Corp.",
       "price": 0.495,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MSTE.TO": {
@@ -12096,7 +12096,7 @@
       "price_source": "Yahoo"
     },
     "MSTU.TO": {
-      "name": "SavvyLong (2X) MSTR ETF",
+      "name": "LFG Daily (2X) MSTR Long ETF",
       "price": 6.68,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -12115,14 +12115,14 @@
     },
     "MSV.TO": {
       "name": "Minco Silver Corporation",
-      "price": 0.445,
+      "price": 0.45,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MT.V": {
       "name": "M3 Metals Corp.",
       "price": 0.16,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MTA.V": {
@@ -12152,7 +12152,7 @@
     "MTH.V": {
       "name": "Mammoth Resources Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MTL.TO": {
@@ -12181,14 +12181,14 @@
     },
     "MTT.V": {
       "name": "Magna Terra Minerals Inc.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MTX.V": {
       "name": "Metalex Ventures Ltd.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MTY.TO": {
@@ -12223,13 +12223,13 @@
     },
     "MUMC.TO": {
       "name": "Manulife Multifactor U.S. Mid Cap Index ETF",
-      "price": 52.09,
-      "price_date": "2026-12-08",
+      "price": 52.02,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MUN.V": {
       "name": "Mundoro Capital Inc.",
-      "price": 0.275,
+      "price": 0.28,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -12241,8 +12241,8 @@
     },
     "MUSA.TO": {
       "name": "Middlefield U.S. Equity Dividend ETF",
-      "price": 25.73,
-      "price_date": "2026-12-08",
+      "price": 25.83,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MUSC.TO": {
@@ -12260,7 +12260,7 @@
     "MUSH.V": {
       "name": "Mercanto Holdings Inc.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "MUU.TO": {
@@ -12338,7 +12338,7 @@
     "NAQ-P.V": {
       "name": "Navigator Acquisition Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NAR.V": {
@@ -12349,14 +12349,14 @@
     },
     "NAU.V": {
       "name": "Nevgold Corp.",
-      "price": 0.59,
-      "price_date": "2026-12-08",
+      "price": 0.56,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NAV.V": {
       "name": "NAVCO Pharmaceuticals Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NBAL.TO": {
@@ -12404,7 +12404,7 @@
     "NBIE.TO": {
       "name": "NBI International Equity Fund",
       "price": 11.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NBIV.TO": {
@@ -12445,20 +12445,20 @@
     },
     "NBQC.TO": {
       "name": "NBI Quebec Growth Fund",
-      "price": 10.42,
-      "price_date": "2026-12-08",
+      "price": 10.48,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NBSC.TO": {
       "name": "NBI Global Small Cap Fund",
-      "price": 10.58,
-      "price_date": "2026-12-08",
+      "price": 10.52,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NBUE.TO": {
       "name": "NBI U.S. Equity Fund",
-      "price": 10.14,
-      "price_date": "2026-12-08",
+      "price": 10.17,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NBUX.TO": {
@@ -12506,7 +12506,7 @@
     "NCP.V": {
       "name": "Nickel Creek Platinum Corp.",
       "price": 0.6,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NCPB.TO": {
@@ -12542,7 +12542,7 @@
     "NED.V": {
       "name": "New Destiny Mining Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NEE.TO": {
@@ -12644,7 +12644,7 @@
     "NGMD.V": {
       "name": "Nugen Medical Devices Inc.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NGPE.TO": {
@@ -12703,8 +12703,8 @@
     },
     "NINT.TO": {
       "name": "NBI Active International Equity ETF",
-      "price": 28.95,
-      "price_date": "2026-12-08",
+      "price": 28.91,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NINV.TO": {
@@ -12716,7 +12716,7 @@
     "NIO.V": {
       "name": "Nio Strategic Metals Inc.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NKE.TO": {
@@ -12740,7 +12740,7 @@
     "NL.V": {
       "name": "Northern Lion Gold Corp.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NLH.V": {
@@ -12752,7 +12752,7 @@
     "NLII-P.V": {
       "name": "NL2 Capital Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NMB.V": {
@@ -12812,7 +12812,7 @@
     "NNX.V": {
       "name": "Nickel North Exploration Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NOA.TO": {
@@ -12841,8 +12841,8 @@
     },
     "NOC.TO": {
       "name": "Northrop Grumman CDR (CAD Hedged)",
-      "price": 19.25,
-      "price_date": "2026-12-08",
+      "price": 19.23,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NOU.TO": {
@@ -12979,7 +12979,7 @@
     },
     "NRN.V": {
       "name": "Northern Shield Resources Inc.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13082,13 +13082,13 @@
     "NTB.V": {
       "name": "New Tymbal Resources Ltd.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NTE.V": {
       "name": "Network Media Group Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NTGA.TO": {
@@ -13142,7 +13142,7 @@
     "NTLX.V": {
       "name": "NeuroThera Labs Inc.",
       "price": 5.2,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NTR.TO": {
@@ -13225,8 +13225,8 @@
     },
     "NVI.V": {
       "name": "Novra Technologies Inc.",
-      "price": 0.095,
-      "price_date": "2026-12-08",
+      "price": 0.09,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NVLH.V": {
@@ -13238,7 +13238,7 @@
     "NVN-P.V": {
       "name": "Navion Capital II Inc.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NVO.TO": {
@@ -13248,7 +13248,7 @@
       "price_source": "Yahoo"
     },
     "NVRO.V": {
-      "name": "NVRO Metals Limited",
+      "name": "EnviroGold Global Limited",
       "price": 0.095,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -13261,7 +13261,7 @@
     },
     "NVT.V": {
       "name": "Nortec Minerals Corp.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13279,7 +13279,7 @@
     },
     "NWST.V": {
       "name": "Northwest Copper Corp.",
-      "price": 0.195,
+      "price": 0.2,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13310,7 +13310,7 @@
     "NXH.V": {
       "name": "Next Hydrogen Solutions Inc.",
       "price": 0.3,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NXLV.V": {
@@ -13328,13 +13328,13 @@
     "NXS.V": {
       "name": "Nexus Gold Corp.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NXTG.TO": {
       "name": "First Trust Indxx NextG ETF",
-      "price": 19.68,
-      "price_date": "2026-12-08",
+      "price": 19.86,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "NYSX.TO": {
@@ -13346,19 +13346,19 @@
     "NZ.V": {
       "name": "New Zealand Energy Corp.",
       "price": 0.35,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OAC-P.V": {
       "name": "Oa Capital Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OAM.V": {
       "name": "OverActive Media Corp.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OBUL.V": {
@@ -13369,7 +13369,7 @@
     },
     "OC.V": {
       "name": "Olive Resource Capital Inc.",
-      "price": 0.105,
+      "price": 0.11,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13382,7 +13382,7 @@
     "OCAP-P.V": {
       "name": "Ocean Shore Capital Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OCEN.V": {
@@ -13435,7 +13435,7 @@
     },
     "OGO.V": {
       "name": "Organto Foods Inc.",
-      "price": 0.295,
+      "price": 0.3,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13466,7 +13466,7 @@
     "OLV.V": {
       "name": "Olivut Resources Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OM.TO": {
@@ -13495,7 +13495,7 @@
     },
     "ONE.V": {
       "name": "01 Quantum Inc.",
-      "price": 0.405,
+      "price": 0.41,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13507,8 +13507,8 @@
     },
     "ONEQ.TO": {
       "name": "CI Global Core Plus Equity ETF",
-      "price": 55.15,
-      "price_date": "2026-12-08",
+      "price": 55.39,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ONEX.TO": {
@@ -13525,14 +13525,14 @@
     },
     "OOR.V": {
       "name": "Opus One Gold Corporation",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OPHR.V": {
       "name": "Ophir Metals Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ORBU.TO": {
@@ -13580,7 +13580,7 @@
     "OSM.V": {
       "name": "Osiris One Metals Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OTC.V": {
@@ -13604,7 +13604,7 @@
     "OVT.V": {
       "name": "Oculus Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OVV.TO": {
@@ -13616,7 +13616,7 @@
     "OWN.V": {
       "name": "Rex Resources Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OXY.TO": {
@@ -13628,7 +13628,7 @@
     "OYL.V": {
       "name": "CGX Energy Inc.",
       "price": 0.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OZ.V": {
@@ -13640,7 +13640,7 @@
     "PA.V": {
       "name": "Palamina Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PAAS.TO": {
@@ -13676,7 +13676,7 @@
     "PALS.V": {
       "name": "Paragon Advanced Labs Inc.",
       "price": 1.51,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PANW.TO": {
@@ -13699,7 +13699,7 @@
     },
     "PAYG.TO": {
       "name": "Brompton Global Equity HighPay ETF",
-      "price": 22.105,
+      "price": 22.11,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13729,14 +13729,14 @@
     },
     "PBD.TO": {
       "name": "Purpose Total Return Bond Fund",
-      "price": 15.68,
-      "price_date": "2026-12-08",
+      "price": 15.69,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PBM.V": {
       "name": "Pacific Bay Minerals Ltd.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PCA.TO": {
@@ -13748,13 +13748,13 @@
     "PCAA-P.V": {
       "name": "PC 1 Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PCLO.V": {
       "name": "Pharmacielo Ltd.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PCON.TO": {
@@ -13771,7 +13771,7 @@
     },
     "PCQ.V": {
       "name": "Petrolympic Ltd.",
-      "price": 0.115,
+      "price": 0.12,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13788,13 +13788,13 @@
       "price_source": "Yahoo"
     },
     "PDC.TO": {
-      "name": "CI Canadian Dividend Index ETF",
+      "name": "Invesco Canadian Dividend Index ETF",
       "price": 49.89,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PDI.TO": {
-      "name": "PDI Gold Limited",
+      "name": "Predictive Discovery Limited",
       "price": 4.69,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -13814,19 +13814,19 @@
     "PDQ.V": {
       "name": "Paradigm Gold Corporation",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PDV.TO": {
       "name": "Prime Dividend Corp.",
       "price": 13.59,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PE.V": {
       "name": "Pure Energy Minerals Limited",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PEAK.V": {
@@ -13855,7 +13855,7 @@
     },
     "PER.V": {
       "name": "Peruvian Metals Corp.",
-      "price": 0.095,
+      "price": 0.1,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13920,7 +13920,7 @@
       "price_source": "Yahoo"
     },
     "PFL.TO": {
-      "name": "CI Canadian Government Floating Rate Index ETF",
+      "name": "Invesco Canadian Government Floating Rate Index ETF",
       "price": 19.49,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -13957,7 +13957,7 @@
     },
     "PGC.V": {
       "name": "Plato Gold Corp.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13969,7 +13969,7 @@
     },
     "PGE.V": {
       "name": "Stillwater Critical Minerals Corp.",
-      "price": 0.245,
+      "price": 0.25,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -13994,7 +13994,7 @@
     "PGP.V": {
       "name": "Power Group Projects Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PGRX.TO": {
@@ -14005,14 +14005,14 @@
     },
     "PGX.V": {
       "name": "Prosper Gold Corp.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PHE.TO": {
       "name": "Purpose Tactical Hedged Equity Fund",
-      "price": 39.43,
-      "price_date": "2026-12-08",
+      "price": 39.49,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PHNM.V": {
@@ -14030,7 +14030,7 @@
     "PHW.TO": {
       "name": "Purpose International Enhanced Equity Income Fund",
       "price": 21.4,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PHX.TO": {
@@ -14090,7 +14090,7 @@
     "PJX.V": {
       "name": "PJX Resources Inc.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PKT.V": {
@@ -14102,13 +14102,13 @@
     "PLAN.V": {
       "name": "Progressive Planet Solutions Inc.",
       "price": 0.32,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PLHI.TO": {
       "name": "Ninepoint Palantir HighShares ETF",
-      "price": 11.0,
-      "price_date": "2026-12-08",
+      "price": 11.15,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PLTR.TO": {
@@ -14132,12 +14132,12 @@
     "PLXX-P.V": {
       "name": "Planet X II Capital Corp.",
       "price": 0.2,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PLY.V": {
       "name": "Playfair Mining Ltd.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -14173,8 +14173,8 @@
     },
     "PMM.TO": {
       "name": "Purpose Multi-Strategy Market Neutral Fund",
-      "price": 28.04,
-      "price_date": "2026-12-08",
+      "price": 28.21,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PMX.V": {
@@ -14210,7 +14210,7 @@
     "POND.V": {
       "name": "Pond Technologies Holdings Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "POOL.V": {
@@ -14240,19 +14240,19 @@
     "PPM.V": {
       "name": "Pacific Imperial Mines Inc.",
       "price": 0.35,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PPP.V": {
       "name": "Prospector Metals Corp.",
-      "price": 0.555,
+      "price": 0.56,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PPR.TO": {
       "name": "Prairie Provident Resources Inc.",
       "price": 0.3,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PR.TO": {
@@ -14263,7 +14263,7 @@
     },
     "PTU.V": {
       "name": "Purepoint Uranium Group Inc.",
-      "price": 0.175,
+      "price": 0.18,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -14298,7 +14298,7 @@
       "price_source": "Yahoo"
     },
     "QQC.TO": {
-      "name": "CI Invesco NASDAQ 100 Index ETF",
+      "name": "Invesco NASDAQ 100 Index ETF",
       "price": 45.66,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -14310,9 +14310,9 @@
       "price_source": "Yahoo"
     },
     "QQJR.TO": {
-      "name": "CI Invesco NASDAQ Next Gen 100 Index ETF",
-      "price": 31.45,
-      "price_date": "2026-12-08",
+      "name": "Invesco NASDAQ Next Gen 100 Index ETF",
+      "price": 31.62,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QQQY.TO": {
@@ -14336,13 +14336,13 @@
     "QST.V": {
       "name": "Questor Technology Inc.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QTLT.TO": {
       "name": "Mackenzie US Government Long Bond Index ETF",
-      "price": 94.3,
-      "price_date": "2026-12-08",
+      "price": 94.06,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QTRH.TO": {
@@ -14372,7 +14372,7 @@
     "QURI.V": {
       "name": "Quri-Mayu Developments Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QUU.TO": {
@@ -14383,8 +14383,8 @@
     },
     "QXM.TO": {
       "name": "CI Morningstar National Bank Quebec Index ETF",
-      "price": 41.89,
-      "price_date": "2026-12-08",
+      "price": 41.96,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QYOU.V": {
@@ -14401,14 +14401,14 @@
     },
     "RAAA.TO": {
       "name": "Corton Enhanced Income Fund",
-      "price": 25.07,
-      "price_date": "2026-12-08",
+      "price": 37.42,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RAC-P.V": {
       "name": "Riverwalk Acquisition Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RAGE.V": {
@@ -14455,8 +14455,8 @@
     },
     "RBCU.TO": {
       "name": "SavvyLong 2X RBC (RY) Equity-Linked ETF",
-      "price": 31.91,
-      "price_date": "2026-12-08",
+      "price": 32.36,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RBN-UN.TO": {
@@ -14546,19 +14546,19 @@
     "RCR-P.V": {
       "name": "Canna 8 Investment Trust",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RCT.V": {
       "name": "Rochester Resources Ltd.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RCTR.TO": {
       "name": "First Trust Bloomberg Nuclear Power ETF",
-      "price": 16.33,
-      "price_date": "2026-12-08",
+      "price": 16.36,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RDBH.TO": {
@@ -14612,7 +14612,7 @@
     "REBL-P.V": {
       "name": "Genesis Acquisition Corp.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "REC.V": {
@@ -14623,7 +14623,7 @@
     },
     "RECO.V": {
       "name": "Reconnaissance Energy Africa Ltd.",
-      "price": 0.625,
+      "price": 0.63,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -14653,14 +14653,14 @@
     },
     "REIT.TO": {
       "name": "Global X Equal Weight Canadian REITs Index ETF",
-      "price": 23.29,
-      "price_date": "2026-12-08",
+      "price": 23.31,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "REKO.V": {
       "name": "Reko International Group Inc.",
       "price": 5.71,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RES.V": {
@@ -14672,7 +14672,7 @@
     "RET.V": {
       "name": "Reitmans (Canada) Limited",
       "price": 2.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "REVX.V": {
@@ -14701,8 +14701,8 @@
     },
     "RGBM.TO": {
       "name": "Return Stacked® Global Balanced & Macro ETF",
-      "price": 28.81,
-      "price_date": "2026-12-08",
+      "price": 28.87,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RGC.V": {
@@ -14714,7 +14714,7 @@
     "RGI.V": {
       "name": "Reco International Group Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RGQO.TO": {
@@ -14813,8 +14813,8 @@
     },
     "RIRA.TO": {
       "name": "Russell Investments Real Assets",
-      "price": 20.73,
-      "price_date": "2026-12-08",
+      "price": 20.75,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RIT.TO": {
@@ -14826,7 +14826,7 @@
     "RIWI.V": {
       "name": "RIWI Corp.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RJX-A.V": {
@@ -14868,7 +14868,7 @@
     "RLYG.V": {
       "name": "Riley Gold Corp.",
       "price": 0.365,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RM.TO": {
@@ -14891,20 +14891,20 @@
     },
     "RMD.V": {
       "name": "Richmond Minerals Inc.",
-      "price": 0.085,
+      "price": 0.09,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RME.V": {
       "name": "Roland Mineral Enterprises Corp.",
       "price": 0.21,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RMI.V": {
       "name": "Ridgestone Mining Inc.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RML.V": {
@@ -14916,7 +14916,7 @@
     "RMO.V": {
       "name": "Rainy Mountain Royalty Corp.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RNCC.TO": {
@@ -14928,7 +14928,7 @@
     "RNCH.V": {
       "name": "Ranchero Gold Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RNCL.TO": {
@@ -14939,7 +14939,7 @@
     },
     "ROAR.V": {
       "name": "Lion Rock Resources Inc.",
-      "price": 0.145,
+      "price": 0.15,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -14964,18 +14964,18 @@
     "ROI.V": {
       "name": "Route1 Inc.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ROK.V": {
       "name": "ROK Resources Inc.",
-      "price": 0.305,
+      "price": 0.31,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ROMJ.V": {
       "name": "Rubicon Organics Inc.",
-      "price": 0.325,
+      "price": 0.33,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -15005,8 +15005,8 @@
     },
     "RPD.TO": {
       "name": "RBC Quant European Dividend Leaders ETF",
-      "price": 38.915,
-      "price_date": "2026-12-08",
+      "price": 38.92,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RPDH.TO": {
@@ -15024,12 +15024,12 @@
     "RPP.V": {
       "name": "Regent Pacific Properties Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RPX.V": {
       "name": "RPX Gold Inc.",
-      "price": 0.095,
+      "price": 0.1,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -15094,19 +15094,19 @@
     "RRCC-P.V": {
       "name": "Raging Rhino Capital Corp.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RRR-UN.V": {
       "name": "R&R Real Estate Investment Trust",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RRRL.V": {
       "name": "River Road Resources Ltd.",
       "price": 0.085,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RS.TO": {
@@ -15118,7 +15118,7 @@
     "RSC-P.V": {
       "name": "Rockmount Capital Corporation",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RSI.TO": {
@@ -15130,7 +15130,7 @@
     "RSM.V": {
       "name": "Resouro Strategic Metals Inc.",
       "price": 0.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RSS.V": {
@@ -15142,31 +15142,31 @@
     "RTE.V": {
       "name": "Route 109 Resources Inc.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RTG.TO": {
       "name": "RTG Mining Inc.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RTH.V": {
       "name": "Rathdowney Resources Ltd.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RTM.V": {
       "name": "RT Minerals Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RTO-P.V": {
       "name": "Chrysalis 12 Inc.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RTX.TO": {
@@ -15184,7 +15184,7 @@
     "RUCC-P.V": {
       "name": "Rupert's Crossing Capital Inc.",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RUD.TO": {
@@ -15208,7 +15208,7 @@
     "RUM.V": {
       "name": "Rocky Mountain Liquor Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RUQP.TO": {
@@ -15225,8 +15225,8 @@
     },
     "RUQS.TO": {
       "name": "RBC Target 2030 U.S. Corporate Bond ETF",
-      "price": 22.09,
-      "price_date": "2026-12-08",
+      "price": 22.08,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RUQT.TO": {
@@ -15255,7 +15255,7 @@
     },
     "RUSH.V": {
       "name": "Carolina Rush Corporation",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -15268,7 +15268,7 @@
     "RV.V": {
       "name": "Pathfinder Ventures Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RVG.V": {
@@ -15308,9 +15308,9 @@
       "price_source": "Yahoo"
     },
     "RYHI.TO": {
-      "name": "Ninepoint RY-Linked HighShares ETF",
-      "price": 12.58,
-      "price_date": "2026-12-08",
+      "name": "Ninepoint Royal Bank HighShares ETF",
+      "price": 12.68,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RYO.V": {
@@ -15333,14 +15333,14 @@
     },
     "S.TO": {
       "name": "Sherritt International Corporation",
-      "price": 0.235,
+      "price": 0.24,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SABA.V": {
       "name": "Saba Energy Ltd.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SAE.V": {
@@ -15363,14 +15363,14 @@
     },
     "SAM.TO": {
       "name": "Starcore International Mines Ltd.",
-      "price": 0.305,
+      "price": 0.31,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SAO.V": {
       "name": "South Atlantic Gold Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SAP.TO": {
@@ -15394,13 +15394,13 @@
     "SAT.V": {
       "name": "Asian Television Network International Ltd.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SATO.V": {
       "name": "SATO Technologies Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SAU.TO": {
@@ -15412,7 +15412,7 @@
     "SAWC-P.V": {
       "name": "Sayward Capital Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SBC.TO": {
@@ -15435,8 +15435,8 @@
     },
     "SBLG.TO": {
       "name": "SLGI MFS Blended Research Low Vol Global Fund",
-      "price": 22.13,
-      "price_date": "2026-12-08",
+      "price": 22.11,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SBLI.TO": {
@@ -15548,7 +15548,7 @@
     "SEGN.V": {
       "name": "Seegnal Inc.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SEND.V": {
@@ -15577,7 +15577,7 @@
     },
     "SFD.TO": {
       "name": "NXT Energy Solutions Inc.",
-      "price": 0.375,
+      "price": 0.38,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -15590,7 +15590,7 @@
     "SGC.V": {
       "name": "Solstice Gold Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SGD.TO": {
@@ -15602,7 +15602,7 @@
     "SGE.V": {
       "name": "Strategem Capital Corporation",
       "price": 0.59,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SGLD.V": {
@@ -15638,7 +15638,7 @@
     "SGU.V": {
       "name": "Signature Resources Ltd.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SGY.TO": {
@@ -15656,7 +15656,7 @@
     "SHK-P.V": {
       "name": "Sparrowhawk Opportunity Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SHLD.TO": {
@@ -15674,7 +15674,7 @@
     "SHLL-P.V": {
       "name": "Shellron Capital Ltd.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SHOP.TO": {
@@ -15698,13 +15698,13 @@
     "SHRP.V": {
       "name": "Sherpa II Holdings Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SHRX.V": {
       "name": "Sharp Therapeutics Corp.",
       "price": 1.37,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SIA.TO": {
@@ -15728,7 +15728,7 @@
     "SIH-UN.TO": {
       "name": "Sustainable Innovation & Health Dividend Fund",
       "price": 16.53,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SII.TO": {
@@ -15740,7 +15740,7 @@
     "SILV.V": {
       "name": "Silver Valley Metals Corp.",
       "price": 0.065,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SIS.TO": {
@@ -15770,7 +15770,7 @@
     "SKK.V": {
       "name": "Strikewell Energy Corp.",
       "price": 0.115,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SKP.V": {
@@ -15782,7 +15782,7 @@
     "SKRR.V": {
       "name": "SKRR Exploration Inc.",
       "price": 0.25,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SKYG.V": {
@@ -15793,8 +15793,8 @@
     },
     "SKYY.TO": {
       "name": "First Trust Cloud Computing ETF",
-      "price": 39.16,
-      "price_date": "2026-12-08",
+      "price": 39.17,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SLG.V": {
@@ -15854,7 +15854,7 @@
     "SLX-P.V": {
       "name": "Searchlight Innovations Inc.",
       "price": 0.095,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SM.V": {
@@ -15866,7 +15866,7 @@
     "SMAR-P.V": {
       "name": "Smartset Services Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SMAX.TO": {
@@ -15878,7 +15878,7 @@
     "SMCD-P.V": {
       "name": "SCD Capital Corp.",
       "price": 0.235,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SMCI.TO": {
@@ -15889,7 +15889,7 @@
     },
     "SMD.V": {
       "name": "Strategic Metals Ltd.",
-      "price": 0.215,
+      "price": 0.22,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -15914,7 +15914,7 @@
     "SMP.V": {
       "name": "Southern Empire Resources Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SMRV.V": {
@@ -15936,7 +15936,7 @@
     "SMY.V": {
       "name": "Search Minerals Inc.",
       "price": 0.215,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SNAG.V": {
@@ -15954,13 +15954,13 @@
     "SNG.V": {
       "name": "Silver Range Resources Ltd.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SNV.V": {
       "name": "Sonoro Energy Ltd.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SNY.TO": {
@@ -16007,8 +16007,8 @@
     },
     "SOLX.TO": {
       "name": "CI Galaxy Solana ETF",
-      "price": 2.94,
-      "price_date": "2026-12-08",
+      "price": 2.95,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SOMA.V": {
@@ -16020,7 +16020,7 @@
     "SOO-P.V": {
       "name": "Spectre Capital Corp.",
       "price": 0.16,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SOU.V": {
@@ -16074,7 +16074,7 @@
     "SPD.V": {
       "name": "Silver Predator Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SPFD.TO": {
@@ -16134,13 +16134,13 @@
     "SPSA-P.V": {
       "name": "SP Strategic Acquisition Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SPX.V": {
       "name": "Stellar AfricaGold Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SPXE.TO": {
@@ -16176,7 +16176,7 @@
     "SPZ.V": {
       "name": "SuperBuzz Inc.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SQG.V": {
@@ -16193,7 +16193,7 @@
     },
     "SR.V": {
       "name": "Strategic Resources Inc.",
-      "price": 0.105,
+      "price": 0.11,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -16216,7 +16216,7 @@
     "SRI.V": {
       "name": "Sparton Resources Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SRQ.V": {
@@ -16252,13 +16252,13 @@
     "SSA.V": {
       "name": "Spectra Products Inc.",
       "price": 0.19,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SSE.V": {
       "name": "Silver Spruce Resources Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SSPX.TO": {
@@ -16270,7 +16270,7 @@
     "SSSS-P.V": {
       "name": "Shooting Star Acquisition Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SSV.V": {
@@ -16282,7 +16282,7 @@
     "SSX.V": {
       "name": "Sleeping Giant Capital Corp.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "STC.TO": {
@@ -16311,7 +16311,7 @@
     },
     "STMP.V": {
       "name": "Stamper Oil & Gas Corp.",
-      "price": 0.065,
+      "price": 0.07,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -16324,7 +16324,7 @@
     "STND.V": {
       "name": "Standard Uranium Ltd.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "STPL.TO": {
@@ -16360,7 +16360,7 @@
     "STW.V": {
       "name": "Stockworks Gold Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "STZ.TO": {
@@ -16383,14 +16383,14 @@
     },
     "SUHI.TO": {
       "name": "Ninepoint Suncor HighShares ETF",
-      "price": 14.91,
-      "price_date": "2026-12-08",
+      "price": 14.93,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SUI.V": {
       "name": "Superior Mining International Corporation",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SUM.V": {
@@ -16413,7 +16413,7 @@
     },
     "SURG.V": {
       "name": "Surge Copper Corp.",
-      "price": 0.305,
+      "price": 0.31,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -16425,7 +16425,7 @@
     },
     "SVB.TO": {
       "name": "Silver Bull Resources, Inc.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -16473,14 +16473,14 @@
     },
     "SVRS.V": {
       "name": "Silver Storm Mining Ltd.",
-      "price": 0.395,
+      "price": 0.4,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SWA.V": {
       "name": "Sarama Resources Ltd.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SWAN.V": {
@@ -16491,14 +16491,14 @@
     },
     "SWIN.TO": {
       "name": "HAMILTON CHAMPIONS TM Enhanced U.S. Dividend ETF",
-      "price": 19.27,
-      "price_date": "2026-12-08",
+      "price": 19.26,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SWLF.V": {
       "name": "Silver Wolf Exploration Ltd.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SWP.TO": {
@@ -16521,7 +16521,7 @@
     },
     "SXL.V": {
       "name": "SLAM Exploration Ltd.",
-      "price": 0.045,
+      "price": 0.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -16593,7 +16593,7 @@
     },
     "TAO.V": {
       "name": "TAG Oil Ltd.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -16654,7 +16654,7 @@
     "TBIX.V": {
       "name": "TrustBIX Inc.",
       "price": 0.005,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TBK.V": {
@@ -16672,7 +16672,7 @@
     "TBLL.V": {
       "name": "Tombill Mines Limited",
       "price": 0.045,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TBLZ-P.V": {
@@ -16732,13 +16732,13 @@
     "TCG-P.V": {
       "name": "Transcontinental Gold Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TCK-P.V": {
       "name": "Trillium Acquisition Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TCL-A.TO": {
@@ -16839,12 +16839,12 @@
     },
     "TDHE.TO": {
       "name": "Harvest Enhanced High Income TD-Linked Shares ETF",
-      "price": 17.15,
-      "price_date": "2026-12-08",
+      "price": 17.39,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TDHI.TO": {
-      "name": "Ninepoint TD-Linked HighShares ETF",
+      "name": "Ninepoint TD HighShares ETF",
       "price": 14.38,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -16918,7 +16918,7 @@
     "TELO.V": {
       "name": "Telo Genomics Corp.",
       "price": 0.035,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TELY.TO": {
@@ -16948,7 +16948,7 @@
     "TES.V": {
       "name": "Tesoro Minerals Corp.",
       "price": 0.16,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TF.TO": {
@@ -17013,7 +17013,7 @@
     },
     "TGOL.V": {
       "name": "Thunder Gold Corp.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -17032,7 +17032,7 @@
     "TGX.V": {
       "name": "TGX Energy & Resources Inc.",
       "price": 0.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "THE.TO": {
@@ -17074,7 +17074,7 @@
     "THY-P.V": {
       "name": "Thermopylae Capital Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TI.TO": {
@@ -17086,7 +17086,7 @@
     "TIDE-P.V": {
       "name": "Intertidal Capital Corp.",
       "price": 0.175,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TIE.V": {
@@ -17150,7 +17150,7 @@
       "price_source": "Yahoo"
     },
     "TKO.TO": {
-      "name": "Trekor Metals Limited",
+      "name": "Taseko Mines Limited",
       "price": 9.01,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -17164,7 +17164,7 @@
     "TLC-P.V": {
       "name": "Timeless Capital Corp.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TLF.TO": {
@@ -17198,9 +17198,9 @@
       "price_source": "Yahoo"
     },
     "TLV.TO": {
-      "name": "CI S&P/TSX Composite Low Volatility Index ETF",
+      "name": "Invesco S&P/TSX Composite Low Volatility Index ETF",
       "price": 45.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TMET.V": {
@@ -17271,32 +17271,32 @@
     },
     "TOKN.TO": {
       "name": "Global X Tokenization Ecosystem Index ETF",
-      "price": 15.86,
-      "price_date": "2026-12-08",
+      "price": 15.85,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TOP-P.V": {
       "name": "Transition Opportunities Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TORC.V": {
       "name": "TinOne Resources Inc.",
       "price": 0.105,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TORQ.V": {
       "name": "Torq Resources Inc.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TORR.V": {
       "name": "Torrent Capital Ltd.",
       "price": 0.37,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TOT.TO": {
@@ -17332,7 +17332,7 @@
     "TPL.V": {
       "name": "Tethys Petroleum Limited",
       "price": 0.83,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TPRF.TO": {
@@ -17344,7 +17344,7 @@
     "TPX-A.TO": {
       "name": "Molson Coors Canada Inc.",
       "price": 60.0,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TPZ.TO": {
@@ -17386,7 +17386,7 @@
     "TR.V": {
       "name": "Troubadour Resources Inc.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRAN.V": {
@@ -17397,14 +17397,14 @@
     },
     "TRBC.V": {
       "name": "Tribeca Resources Corporation",
-      "price": 0.175,
+      "price": 0.18,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRBE.V": {
       "name": "Tribe Property Technologies Inc.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRCG.V": {
@@ -17440,13 +17440,13 @@
     "TRS.V": {
       "name": "Tres-Or Resources Ltd.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRSL.TO": {
       "name": "BetaPro 3x Russell 2000 Daily Leveraged Bull Alternative ETF",
-      "price": 21.79,
-      "price_date": "2026-12-08",
+      "price": 21.71,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRU.V": {
@@ -17458,13 +17458,13 @@
     "TRV-P.V": {
       "name": "Treviso Capital Corp.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRVI.TO": {
       "name": "Harvest Travel & Leisure Income ETF",
-      "price": 19.65,
-      "price_date": "2026-12-08",
+      "price": 19.79,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TRVL.TO": {
@@ -17494,7 +17494,7 @@
     "TSD.V": {
       "name": "Tsodilo Resources Limited",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TSG.V": {
@@ -17602,7 +17602,7 @@
     "TTGI.V": {
       "name": "Turnium Technology Group Inc.",
       "price": 0.25,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TTI.V": {
@@ -17625,8 +17625,8 @@
     },
     "TTTX.TO": {
       "name": "Global X Innovative Bluechip Top 10 Index ETF",
-      "price": 30.66,
-      "price_date": "2026-12-08",
+      "price": 30.73,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TTZ.V": {
@@ -17649,8 +17649,8 @@
     },
     "TUHY.TO": {
       "name": "TD Active U.S. High Yield Bond ETF",
-      "price": 19.4,
-      "price_date": "2026-12-08",
+      "price": 19.31,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TUK.V": {
@@ -17716,7 +17716,7 @@
     "TVI.V": {
       "name": "Tvi Pacific Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TVK.TO": {
@@ -17746,7 +17746,7 @@
     "TWR.V": {
       "name": "Tower Resources Ltd.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "TXF.TO": {
@@ -17769,7 +17769,7 @@
     },
     "TXP.TO": {
       "name": "Touchstone Exploration Inc.",
-      "price": 0.135,
+      "price": 0.14,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -17793,8 +17793,8 @@
     },
     "UBSS.TO": {
       "name": "UBS CDR (CAD Hedged)",
-      "price": 29.69,
-      "price_date": "2026-12-08",
+      "price": 30.03,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "UCSH-U.TO": {
@@ -17824,19 +17824,19 @@
     "UFC.V": {
       "name": "Urbanfund Corp.",
       "price": 0.85,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "UGD.V": {
       "name": "Unigold Inc.",
       "price": 0.14,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "UIG.V": {
       "name": "Urban Infrastructure Group Inc.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ULV-C.TO": {
@@ -17902,7 +17902,7 @@
     "UPT-P.V": {
       "name": "Upstart Investments Inc.",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "URB.TO": {
@@ -17926,7 +17926,7 @@
     "URZ.V": {
       "name": "URZ3 Energy Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "USA.TO": {
@@ -17955,8 +17955,8 @@
     },
     "USHA.V": {
       "name": "Usha Resources Ltd.",
-      "price": 0.03,
-      "price_date": "2026-12-08",
+      "price": 0.025,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "USS.V": {
@@ -18022,7 +18022,7 @@
     "VAL-P.V": {
       "name": "Valencia Capital Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VALT.TO": {
@@ -18034,7 +18034,7 @@
     "VAND.V": {
       "name": "Largo Physical Vanadium Corp",
       "price": 0.5,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VAU.V": {
@@ -18051,8 +18051,8 @@
     },
     "VBNK.TO": {
       "name": "VersaBank",
-      "price": 29.17,
-      "price_date": "2026-11-24",
+      "price": 28.15,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VCB.TO": {
@@ -18064,7 +18064,7 @@
     "VCC-P.V": {
       "name": "Veteran Capital Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VCE.TO": {
@@ -18148,7 +18148,7 @@
     "VENT.V": {
       "name": "Ventra Metals Corp.",
       "price": 0.19,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VEQT.TO": {
@@ -18178,7 +18178,7 @@
     "VG.V": {
       "name": "Volcanic Gold Mines Inc",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VGC.TO": {
@@ -18207,7 +18207,7 @@
     },
     "VGN.V": {
       "name": "Greencastle Resources Ltd.",
-      "price": 0.015,
+      "price": 0.02,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -18268,7 +18268,7 @@
     "VIS.V": {
       "name": "Visionstate Corp.",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VISA.TO": {
@@ -18292,7 +18292,7 @@
     "VIZ.V": {
       "name": "Visionary Metals Corp.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VKG.V": {
@@ -18310,13 +18310,13 @@
     "VLC.V": {
       "name": "Velocity Minerals Ltd.",
       "price": 0.205,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VLD.V": {
       "name": "Vinland Lithium Inc.",
       "price": 0.36,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VLE.TO": {
@@ -18327,7 +18327,7 @@
     },
     "VLI.V": {
       "name": "Vision Lithium Inc.",
-      "price": 0.095,
+      "price": 0.1,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -18340,13 +18340,13 @@
     "VLN.TO": {
       "name": "Velan Inc.",
       "price": 17.7,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VLX.V": {
       "name": "Velox Energy Materials Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VM.V": {
@@ -18394,7 +18394,7 @@
     "VO.V": {
       "name": "Valore Metals Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VOLX.TO": {
@@ -18411,13 +18411,13 @@
     },
     "VPI.V": {
       "name": "Vitality Products Inc.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VPT.V": {
       "name": "VentriPoint Diagnostics Ltd.",
-      "price": 0.065,
+      "price": 0.07,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -18502,7 +18502,7 @@
     "VTX.V": {
       "name": "Vertex Resource Group Ltd.",
       "price": 0.245,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VUDH.TO": {
@@ -18519,18 +18519,18 @@
     },
     "VUL.V": {
       "name": "Vulcan Minerals Inc.",
-      "price": 0.365,
+      "price": 0.37,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VUN.TO": {
-      "name": "Vanguard Morningstar U.S. Total Market Index ETF",
+      "name": "Vanguard U.S. Total Market Index ETF",
       "price": 139.05,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VUS.TO": {
-      "name": "Vanguard Morningstar U.S. Total Market Index ETF (CAD-hedged)",
+      "name": "Vanguard U.S. Total Market Index ETF (CAD-hedged)",
       "price": 122.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -18544,7 +18544,7 @@
     "VVC.V": {
       "name": "VVC Exploration Corporation",
       "price": 0.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VVL.TO": {
@@ -18567,7 +18567,7 @@
     },
     "VVTM.V": {
       "name": "VVT Med Inc.",
-      "price": 0.155,
+      "price": 0.16,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -18580,7 +18580,7 @@
     "VXL.V": {
       "name": "Vaxil Bio Ltd.",
       "price": 0.115,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "VXM.TO": {
@@ -18628,7 +18628,7 @@
     "WAT-P.V": {
       "name": "Whatcom Capital II Corp",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WAVE.V": {
@@ -18640,7 +18640,7 @@
     "WBE.V": {
       "name": "WestBond Enterprises Corporation",
       "price": 0.23,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WCE.V": {
@@ -18652,7 +18652,7 @@
     "WCM-A.TO": {
       "name": "Wilmington Capital Management Inc.",
       "price": 2.75,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WCN.TO": {
@@ -18670,7 +18670,7 @@
     "WCSB.V": {
       "name": "Decimus Oil Corp.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WCU.V": {
@@ -18699,14 +18699,14 @@
     },
     "WEC.V": {
       "name": "Winchester Equity Corporation",
-      "price": 0.015,
+      "price": 0.02,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WED.V": {
       "name": "The Westaim Corporation",
-      "price": 13.44,
-      "price_date": "2026-12-08",
+      "price": 14.13,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WEED.TO": {
@@ -18753,8 +18753,8 @@
     },
     "WGF.V": {
       "name": "Wescan Goldfields Inc.",
-      "price": 0.09,
-      "price_date": "2026-12-08",
+      "price": 0.1,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WGLD.V": {
@@ -18801,14 +18801,14 @@
     },
     "WILD.TO": {
       "name": "WildBrain Ltd.",
-      "price": 1.265,
+      "price": 1.27,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WINS.V": {
       "name": "Winshear Metals Corp.",
       "price": 0.05,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WISH.V": {
@@ -18826,7 +18826,7 @@
     "WLF.V": {
       "name": "Wolfden Resources Corporation",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WM.TO": {
@@ -18844,7 +18844,7 @@
     "WMS.V": {
       "name": "Western Metallica Resources Corp.",
       "price": 0.075,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WMT.TO": {
@@ -18862,7 +18862,7 @@
     "WOOD-P.V": {
       "name": "Woodbridge Ventures II Inc.",
       "price": 0.065,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WPG.V": {
@@ -18884,9 +18884,9 @@
       "price_source": "Yahoo"
     },
     "WPR.V": {
-      "name": "CANPR Technology LTD.",
+      "name": "CANPR Technology  LTD.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WPRT.TO": {
@@ -18926,7 +18926,7 @@
     "WSK.V": {
       "name": "Wildsky Resources Inc.",
       "price": 0.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WSP.TO": {
@@ -18956,13 +18956,13 @@
     "WVM.V": {
       "name": "West Vault Mining Inc.",
       "price": 1.6,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WWA-P.V": {
       "name": "Whitewater Acquisition Corp.",
       "price": 0.17,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WWT.V": {
@@ -19034,7 +19034,7 @@
     "XCAP-P.V": {
       "name": "Exelerate Capital Corp.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XCB.TO": {
@@ -19123,8 +19123,8 @@
     },
     "XDRV.TO": {
       "name": "iShares Global Electric and Autonomous Vehicles Index ETF",
-      "price": 37.54,
-      "price_date": "2026-12-08",
+      "price": 37.29,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XDSR.TO": {
@@ -19177,7 +19177,7 @@
     },
     "XEI.TO": {
       "name": "iShares S&P/TSX Composite High Dividend Index ETF",
-      "price": 40.505,
+      "price": 40.51,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19267,7 +19267,7 @@
     },
     "XGC.V": {
       "name": "Xali Gold Corp.",
-      "price": 0.185,
+      "price": 0.19,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19339,7 +19339,7 @@
     },
     "XIG.TO": {
       "name": "iShares U.S. IG Corporate Bond Index ETF (CAD-Hedged)",
-      "price": 18.375,
+      "price": 18.38,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19352,7 +19352,7 @@
     "XIM.V": {
       "name": "Ximen Mining Corp.",
       "price": 0.055,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XIN.TO": {
@@ -19381,7 +19381,7 @@
     },
     "XIU.TO": {
       "name": "iShares S&P/TSX 60 Index ETF",
-      "price": 53.235,
+      "price": 53.24,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19424,7 +19424,7 @@
     "XMF-A.TO": {
       "name": "M Split Corp.",
       "price": 1.61,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XMH.TO": {
@@ -19441,8 +19441,8 @@
     },
     "XML.TO": {
       "name": "iShares MSCI Min Vol EAFE Index ETF (CAD-Hedged)",
-      "price": 36.49,
-      "price_date": "2026-12-08",
+      "price": 36.38,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XMM.TO": {
@@ -19453,8 +19453,8 @@
     },
     "XMS.TO": {
       "name": "iShares MSCI Min Vol USA Index ETF (CAD-Hedged)",
-      "price": 40.88,
-      "price_date": "2026-12-08",
+      "price": 41.06,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XMTM.TO": {
@@ -19483,8 +19483,8 @@
     },
     "XMY.TO": {
       "name": "iShares MSCI Min Vol Global Index ETF (CAD-Hedged)",
-      "price": 36.16,
-      "price_date": "2026-12-08",
+      "price": 36.1,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XNDU.TO": {
@@ -19502,19 +19502,19 @@
     "XOX-P.V": {
       "name": "Planet X Capital Corp.",
       "price": 0.2,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XPF.TO": {
       "name": "iShares S&P/TSX North American Preferred Stock Index ETF (CAD-Hedged)",
-      "price": 14.425,
+      "price": 14.43,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XPLR.V": {
       "name": "Xplore Resources Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XQB.TO": {
@@ -19549,7 +19549,7 @@
     },
     "XRE.TO": {
       "name": "iShares S&P/TSX Capped REIT Index ETF",
-      "price": 16.095,
+      "price": 16.1,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19585,8 +19585,8 @@
     },
     "XSC.TO": {
       "name": "iShares Conservative Short Term Strategic Fixed Income ETF",
-      "price": 17.08,
-      "price_date": "2026-12-08",
+      "price": 17.09,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XSE.TO": {
@@ -19627,12 +19627,12 @@
     },
     "XSI.TO": {
       "name": "iShares Short Term Strategic Fixed Income ETF",
-      "price": 16.13,
-      "price_date": "2026-12-08",
+      "price": 16.14,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XSMB.TO": {
-      "name": "iShares Core Canadian 1-10 Year Bond Index ETF",
+      "name": "iShares Core Canadian Short-Mid Term Universe Bond Index ETF",
       "price": 39.38,
       "price_date": "2026-12-08",
       "price_source": "Yahoo"
@@ -19753,7 +19753,7 @@
     },
     "XTR.TO": {
       "name": "iShares Diversified Monthly Income ETF",
-      "price": 12.375,
+      "price": 12.38,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19850,7 +19850,7 @@
     "YEG.V": {
       "name": "Yorkton Equity Group Inc.",
       "price": 0.08,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "YES.V": {
@@ -19862,7 +19862,7 @@
     "YFI.V": {
       "name": "Edgewater Wireless Systems Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "YGR.TO": {
@@ -19879,7 +19879,7 @@
     },
     "YNV.V": {
       "name": "Ynvisible Interactive Inc.",
-      "price": 0.035,
+      "price": 0.04,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19892,7 +19892,7 @@
     "YSK-P.V": {
       "name": "Space Kingdom Digital Capital Corp.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "YTY.V": {
@@ -19921,7 +19921,7 @@
     },
     "ZAG.TO": {
       "name": "BMO Aggregate Bond Index ETF",
-      "price": 13.585,
+      "price": 13.59,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -19946,13 +19946,13 @@
     "ZBNI.V": {
       "name": "Zeb Nickel Corp.",
       "price": 0.11,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZC.V": {
       "name": "Zimtu Capital Corp.",
       "price": 0.35,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZCB.TO": {
@@ -20072,7 +20072,7 @@
     "ZENI-P.V": {
       "name": "Zenith Capital Corporation",
       "price": 0.06,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZEQL.TO": {
@@ -20126,12 +20126,12 @@
     "ZFR.V": {
       "name": "Zephyr Minerals Ltd.",
       "price": 0.09,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZFS.TO": {
       "name": "BMO Short Federal Bond Index ETF",
-      "price": 13.805,
+      "price": 13.81,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -20173,7 +20173,7 @@
     },
     "ZHY.TO": {
       "name": "BMO High Yield US Corporate Bond Hedged to CAD Index ETF",
-      "price": 10.285,
+      "price": 10.29,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -20246,7 +20246,7 @@
     "ZLTO.V": {
       "name": "BULGOLD Inc.",
       "price": 0.04,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZLU.TO": {
@@ -20258,7 +20258,7 @@
     "ZMA.V": {
       "name": "ZoomAway Technologies Inc.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZMI.TO": {
@@ -20305,7 +20305,7 @@
     },
     "ZNX.V": {
       "name": "Zincx Resources Corp.",
-      "price": 0.215,
+      "price": 0.22,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -20317,14 +20317,14 @@
     },
     "ZON.V": {
       "name": "Zonte Metals Inc.",
-      "price": 0.055,
+      "price": 0.06,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZONE.V": {
       "name": "Zonetail Inc.",
       "price": 0.015,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZPAY.TO": {
@@ -20467,8 +20467,8 @@
     },
     "ZUP.TO": {
       "name": "BMO US Preferred Share Index ETF",
-      "price": 17.48,
-      "price_date": "2026-12-08",
+      "price": 17.5,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZUQ.TO": {
@@ -20611,20 +20611,20 @@
     },
     "ZXLB.TO": {
       "name": "BMO SPDR Materials Select Sector Index ETF",
-      "price": 34.47,
-      "price_date": "2026-12-08",
+      "price": 34.1,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZXLC.TO": {
       "name": "BMO SPDR Communication Services Select Sector Index ETF",
-      "price": 31.64,
-      "price_date": "2026-12-08",
+      "price": 32.2,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZXLE.TO": {
       "name": "BMO SPDR Energy Select Sector Index ETF",
-      "price": 42.14,
-      "price_date": "2026-12-08",
+      "price": 42.11,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZXLF.TO": {
@@ -20635,8 +20635,8 @@
     },
     "ZXLI.TO": {
       "name": "BMO SPDR Industrials Select Sector Index ETF",
-      "price": 35.38,
-      "price_date": "2026-12-08",
+      "price": 35.6,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZXLK.TO": {
@@ -20671,8 +20671,8 @@
     },
     "ZXLY.TO": {
       "name": "BMO SPDR Consumer Discretionary Select Sector Index ETF",
-      "price": 30.12,
-      "price_date": "2026-12-08",
+      "price": 30.23,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZXM.TO": {
@@ -20689,8 +20689,8 @@
     },
     "ZZZD.TO": {
       "name": "BMO Tactical Dividend ETF Fund",
-      "price": 32.61,
-      "price_date": "2026-12-08",
+      "price": 32.72,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OBE.TO": {
@@ -20725,14 +20725,14 @@
     },
     "ONEC.TO": {
       "name": "Accelerate OneChoice Alternative Multi-Asset Fund",
-      "price": 25.79,
-      "price_date": "2026-12-08",
+      "price": 25.82,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OPW.V": {
       "name": "Opawica Explorations Inc.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "OR.TO": {
@@ -20750,7 +20750,7 @@
     "ORC-A.V": {
       "name": "Orca Energy Group Inc.",
       "price": 20.0,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ORIO.TO": {
@@ -20761,14 +20761,14 @@
     },
     "PACF.TO": {
       "name": "Purpose Active Conservative Fund",
-      "price": 25.02,
-      "price_date": "2026-12-08",
+      "price": 25.03,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PAT.V": {
       "name": "Patterson Metals Corp.",
       "price": 1.01,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PAYL.TO": {
@@ -20798,7 +20798,7 @@
     "PCP-P.V": {
       "name": "Pender Street Capital Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PCU.V": {
@@ -20828,13 +20828,13 @@
     "PHD.V": {
       "name": "Providence Gold Mines Inc.",
       "price": 0.025,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PINV.TO": {
       "name": "Purpose Global Innovators Fund",
-      "price": 25.25,
-      "price_date": "2026-12-08",
+      "price": 25.73,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PLDI.TO": {
@@ -20900,7 +20900,7 @@
     "PPX.V": {
       "name": "PPX Mining Corp.",
       "price": 0.22,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PRA.TO": {
@@ -20924,7 +20924,7 @@
     "PRM.TO": {
       "name": "Big Pharma Split Corp.",
       "price": 16.37,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PRN.TO": {
@@ -20935,8 +20935,8 @@
     },
     "PRP.TO": {
       "name": "Purpose Conservative Income Fund",
-      "price": 20.4,
-      "price_date": "2026-12-08",
+      "price": 20.41,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PRQ.TO": {
@@ -20958,7 +20958,7 @@
       "price_source": "Yahoo"
     },
     "PSB.TO": {
-      "name": "CI 1-5 Year Laddered Investment Grade Corporate Bond Index ETF",
+      "name": "Invesco 1-5 Year Laddered Investment Grade Corporate Bond Index ETF",
       "price": 17.9,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -20996,7 +20996,7 @@
     "PTE.V": {
       "name": "Pioneering Technology Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PTF.V": {
@@ -21044,7 +21044,7 @@
     "PVT.V": {
       "name": "Pivotree Inc.",
       "price": 1.11,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PWER.V": {
@@ -21062,7 +21062,7 @@
     "PWRO.V": {
       "name": "Power One Resources Corp.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PWRS.TO": {
@@ -21073,12 +21073,12 @@
     },
     "PX.V": {
       "name": "Pelangio Exploration Inc.",
-      "price": 0.125,
+      "price": 0.13,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PXC.TO": {
-      "name": "CI RAFI Canadian Index ETF",
+      "name": "Invesco RAFI Canadian Index ETF",
       "price": 64.27,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21090,7 +21090,7 @@
       "price_source": "Yahoo"
     },
     "PXU-F.TO": {
-      "name": "CI Invesco RAFI U.S. Index ETF",
+      "name": "Invesco RAFI U.S. Index ETF",
       "price": 82.25,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21133,8 +21133,8 @@
     },
     "QCLN.TO": {
       "name": "First Trust NASDAQ Clean Edge Green Energy ETF",
-      "price": 19.14,
-      "price_date": "2026-12-08",
+      "price": 18.91,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QCOM.TO": {
@@ -21198,7 +21198,7 @@
       "price_source": "Yahoo"
     },
     "QQCE.TO": {
-      "name": "CI ESG NASDAQ 100 Index ETF",
+      "name": "Invesco ESG NASDAQ 100 Index ETF",
       "price": 38.45,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21253,8 +21253,8 @@
     },
     "QSB.TO": {
       "name": "Mackenzie Canadian Short-Term Bond Index ETF",
-      "price": 98.63,
-      "price_date": "2026-12-08",
+      "price": 98.62,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QSP-UN.TO": {
@@ -21265,7 +21265,7 @@
     },
     "RRI.V": {
       "name": "Riverside Resources Inc.",
-      "price": 0.315,
+      "price": 0.32,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -21330,7 +21330,7 @@
     "SFI.TO": {
       "name": "Solution Financial Inc.",
       "price": 0.265,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SHL.V": {
@@ -21348,7 +21348,7 @@
     "SIEN.V": {
       "name": "Sienna Resources Inc.",
       "price": 0.07,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SLCA.TO": {
@@ -21372,7 +21372,7 @@
     "SOLI-P.V": {
       "name": "Solid Impact Investments Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SOXD.TO": {
@@ -21420,7 +21420,7 @@
     "VCT.V": {
       "name": "Volt Carbon Technologies Inc.",
       "price": 0.03,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WHY.V": {
@@ -21436,7 +21436,7 @@
       "price_source": "Yahoo"
     },
     "WOLF.V": {
-      "name": "Grey Wolf Health Corp.",
+      "name": "Grey Wolf Animal Health Corp.",
       "price": 1.76,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21444,7 +21444,7 @@
     "WP.V": {
       "name": "Western Pacific Trust Company",
       "price": 0.12,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "XDGH.TO": {
@@ -21474,7 +21474,7 @@
     "YAY.V": {
       "name": "THS Maple Holdings Ltd.",
       "price": 0.15,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZCDB.TO": {
@@ -21551,8 +21551,8 @@
     },
     "PBI.TO": {
       "name": "Purpose Best Ideas Fund",
-      "price": 52.15,
-      "price_date": "2026-12-08",
+      "price": 52.35,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PBL.TO": {
@@ -21582,7 +21582,7 @@
     "PRG.V": {
       "name": "Precipitate Gold Corp.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PSI.TO": {
@@ -21605,18 +21605,18 @@
     },
     "PUMA.V": {
       "name": "Puma Exploration Inc.",
-      "price": 0.075,
+      "price": 0.08,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PWM.V": {
       "name": "Power Metals Corp.",
-      "price": 0.405,
+      "price": 0.41,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "PXS.TO": {
-      "name": "CI Invesco RAFI U.S. Index ETF II",
+      "name": "Invesco RAFI U.S. Index ETF II",
       "price": 68.17,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21634,9 +21634,9 @@
       "price_source": "Yahoo"
     },
     "PZW.TO": {
-      "name": "CI Invesco RAFI Global Small-Mid ETF",
-      "price": 46.74,
-      "price_date": "2026-12-08",
+      "name": "Invesco RAFI Global Small-Mid ETF",
+      "price": 46.85,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QBR-A.TO": {
@@ -21672,11 +21672,11 @@
     "QPT.V": {
       "name": "Quest PharmaTech Inc.",
       "price": 0.02,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "QQEQ.TO": {
-      "name": "CI NASDAQ 100 Equal Weight Index ETF",
+      "name": "Invesco NASDAQ 100 Equal Weight Index ETF",
       "price": 35.23,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21702,7 +21702,7 @@
     "ROSH-P.V": {
       "name": "Roshni Capital Inc.",
       "price": 0.13,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "RSMX.V": {
@@ -21726,7 +21726,7 @@
     "SEVN-P.V": {
       "name": "Seven Oaks Capital Corp.",
       "price": 0.1,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SF.V": {
@@ -21737,7 +21737,7 @@
     },
     "SGQ.V": {
       "name": "SouthGobi Resources Ltd",
-      "price": 0.295,
+      "price": 0.3,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -21762,7 +21762,7 @@
     "SRL.V": {
       "name": "Salazar Resources Limited",
       "price": 0.29,
-      "price_date": "2026-12-08",
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "SSRM.TO": {
@@ -21784,7 +21784,7 @@
       "price_source": "Yahoo"
     },
     "TOM.V": {
-      "name": "Trinity Silver Corp.",
+      "name": "Trinity One Metals Ltd.",
       "price": 0.12,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
@@ -21803,8 +21803,8 @@
     },
     "UMI.TO": {
       "name": "CI U.S. MidCap Dividend Index ETF",
-      "price": 36.1,
-      "price_date": "2026-12-08",
+      "price": 36.01,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "WAST.TO": {
@@ -21827,8 +21827,8 @@
     },
     "ZDIV.TO": {
       "name": "BMO MSCI Canada IMI High Dividend Yield Index ETF",
-      "price": 36.18,
-      "price_date": "2026-12-08",
+      "price": 36.25,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
     "ZEO.TO": {
@@ -21845,7 +21845,7 @@
     },
     "ZFL.TO": {
       "name": "BMO Long Federal Bond Index ETF",
-      "price": 11.745,
+      "price": 11.75,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -21893,7 +21893,7 @@
     },
     "SGZ.V": {
       "name": "Sego Resources Inc.",
-      "price": 0.025,
+      "price": 0.03,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -21923,7 +21923,7 @@
     },
     "FCA-U.V": {
       "name": "Firm Capital Apartment Real Estate Investment Trust",
-      "price": 2.65,
+      "price": 3.51,
       "price_date": "2026-12-09",
       "price_source": "Yahoo"
     },
@@ -22573,6 +22573,12 @@
       "name": "Caldwell U.S. Dividend Advantage Fund",
       "price": 17.22,
       "price_date": "2026-12-08",
+      "price_source": "Yahoo"
+    },
+    "HEMP.V": {
+      "name": "Hempalta Corp.",
+      "price": 0.005,
+      "price_date": "2026-12-09",
       "price_source": "Yahoo"
     }
   }
