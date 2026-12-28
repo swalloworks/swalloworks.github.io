@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:03:29.014468-05:00",
+  "updated_at": "2026-12-28T04:06:59.601812-05:00",
   "prices": {
     "A": {
       "name": "Agilent Technologies Inc.",
@@ -1531,7 +1531,7 @@
     },
     "AIDX": {
       "name": "20/20 Biolabs Inc.",
-      "price": 0.11,
+      "price": 0.1131,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -7707,7 +7707,7 @@
     },
     "BOXL": {
       "name": "Boxlight Corporation",
-      "price": 0.135,
+      "price": 0.1346,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -16009,7 +16009,7 @@
     },
     "DUO": {
       "name": "Fangdd Network Group Ltd.",
-      "price": 0.398,
+      "price": 0.3975,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -17713,7 +17713,7 @@
     },
     "ENLV": {
       "name": "Enlivex Ltd.",
-      "price": 0.279,
+      "price": 1.395,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -30827,7 +30827,7 @@
     },
     "JEM": {
       "name": "707 Cayman Holdings Limited",
-      "price": 0.41,
+      "price": 0.4098,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -32777,7 +32777,7 @@
     },
     "KTTA": {
       "name": "Pasithea Therapeutics Corp.",
-      "price": 0.364,
+      "price": 0.3636,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -45023,7 +45023,7 @@
     },
     "PULM": {
       "name": "Pulmatrix Inc.",
-      "price": 1.378,
+      "price": 11.024,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -49805,7 +49805,7 @@
     },
     "SES": {
       "name": "SES AI Corporation",
-      "price": 0.37,
+      "price": 0.3699,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -51359,7 +51359,7 @@
     },
     "SMX": {
       "name": "SMX (Security Matters) Public Limited Company",
-      "price": 2.44,
+      "price": 9.1192,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -54197,7 +54197,7 @@
     },
     "TCRX": {
       "name": "TScan Therapeutics Inc.",
-      "price": 0.088,
+      "price": 0.0884,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -55925,7 +55925,7 @@
     },
     "TRAW": {
       "name": "Traws Pharma Inc.",
-      "price": 0.18,
+      "price": 2.7,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -59820,7 +59820,7 @@
     "VSTD": {
       "name": "Vestand Inc.",
       "price": 0.0013,
-      "price_date": "2026-12-24",
+      "price_date": "2026-12-25",
       "price_source": "Yahoo"
     },
     "VSTL": {
@@ -59903,7 +59903,7 @@
     },
     "VTGN": {
       "name": "Vistagen Therapeutics Inc.",
-      "price": 0.11,
+      "price": 0.1095,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -62999,7 +62999,7 @@
     },
     "YOUL": {
       "name": "Youlife Group Inc.",
-      "price": 0.119,
+      "price": 2.38,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -64013,7 +64013,7 @@
     },
     "ADBT": {
       "name": "Advasa Holdings Inc.",
-      "price": 0.06,
+      "price": 0.0638,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
@@ -67817,7 +67817,7 @@
     },
     "SRTM": {
       "name": "Stratum Holdings Corp.",
-      "price": 0.043,
+      "price": 0.86,
       "price_date": "2026-12-24",
       "price_source": "Yahoo"
     },
