@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:58:51.166738+08:00",
+  "updated_at": "2027-01-01T13:59:16.035158+08:00",
   "prices": {
     "00400A.TW": {
       "name": "主動國泰動能高息",
@@ -256,7 +256,7 @@
     "00643K.TW": {
       "name": "群益深証中小+R",
       "price": 2.96,
-      "price_date": "2026-12-29",
+      "price_date": "2026-12-30",
       "price_source": "Yahoo"
     },
     "00645.TW": {
@@ -1156,7 +1156,7 @@
     "00870B.TWO": {
       "name": "元大15年EM主權債",
       "price": 26.96,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "00875.TW": {
@@ -2206,7 +2206,7 @@
     "1213.TW": {
       "name": "大飲",
       "price": 6.35,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1215.TW": {
@@ -2518,7 +2518,7 @@
     "1413.TW": {
       "name": "宏洲",
       "price": 8.97,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1414.TW": {
@@ -2554,7 +2554,7 @@
     "1423.TW": {
       "name": "利華",
       "price": 34.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1432.TW": {
@@ -2572,7 +2572,7 @@
     "1435.TW": {
       "name": "中福",
       "price": 15.1,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1436.TW": {
@@ -2746,7 +2746,7 @@
     "1470.TW": {
       "name": "大統新創",
       "price": 22.85,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1471.TW": {
@@ -2836,7 +2836,7 @@
     "1516.TW": {
       "name": "川飛",
       "price": 18.35,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1517.TW": {
@@ -2944,7 +2944,7 @@
     "1538.TW": {
       "name": "正峰",
       "price": 6.3,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "1539.TW": {
@@ -3616,7 +3616,7 @@
     "2024.TW": {
       "name": "志聯",
       "price": 12.2,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "2025.TW": {
@@ -3760,7 +3760,7 @@
     "2073.TWO": {
       "name": "雄順",
       "price": 25.2,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "2101.TW": {
@@ -4744,7 +4744,7 @@
     "2496.TW": {
       "name": "卓越",
       "price": 49.85,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "2497.TW": {
@@ -5134,7 +5134,7 @@
     "2712.TW": {
       "name": "遠雄來",
       "price": 12.65,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "2718.TWO": {
@@ -5566,7 +5566,7 @@
     "2947.TWO": {
       "name": "振宇五金",
       "price": 54.5,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "2948.TWO": {
@@ -5578,7 +5578,7 @@
     "2949.TWO": {
       "name": "欣新網",
       "price": 49.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "3002.TW": {
@@ -5908,7 +5908,7 @@
     "3064.TWO": {
       "name": "泰偉",
       "price": 13.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "3066.TWO": {
@@ -5998,7 +5998,7 @@
     "3095.TWO": {
       "name": "及成",
       "price": 21.75,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "3105.TWO": {
@@ -6028,7 +6028,7 @@
     "3122.TWO": {
       "name": "笙泉",
       "price": 17.6,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "3128.TWO": {
@@ -6364,7 +6364,7 @@
     "3288.TWO": {
       "name": "點晶",
       "price": 18.35,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "3289.TWO": {
@@ -7186,7 +7186,7 @@
     "3632.TWO": {
       "name": "研勤",
       "price": 13.85,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "3645.TW": {
@@ -7756,7 +7756,7 @@
     "4304.TWO": {
       "name": "勝昱",
       "price": 15.25,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4305.TWO": {
@@ -7822,7 +7822,7 @@
     "4420.TWO": {
       "name": "光明",
       "price": 32.45,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4426.TW": {
@@ -7846,7 +7846,7 @@
     "4433.TWO": {
       "name": "興采",
       "price": 12.7,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4438.TW": {
@@ -7864,7 +7864,7 @@
     "4440.TW": {
       "name": "宜新實業",
       "price": 16.45,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4441.TW": {
@@ -7966,7 +7966,7 @@
     "4535.TWO": {
       "name": "至興",
       "price": 23.1,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4536.TW": {
@@ -8020,7 +8020,7 @@
     "4550.TWO": {
       "name": "長佳",
       "price": 23.7,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4551.TW": {
@@ -8176,7 +8176,7 @@
     "4609.TWO": {
       "name": "唐鋒",
       "price": 3.7,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4702.TWO": {
@@ -8242,7 +8242,7 @@
     "4728.TWO": {
       "name": "雙美",
       "price": 389.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4729.TWO": {
@@ -8386,13 +8386,13 @@
     "4804.TWO": {
       "name": "大略-KY",
       "price": 9.4165,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4806.TWO": {
       "name": "桂田文創",
       "price": 9.01,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "4807.TW": {
@@ -8806,7 +8806,7 @@
     "5220.TWO": {
       "name": "萬達光電",
       "price": 17.75,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "5222.TW": {
@@ -9286,7 +9286,7 @@
     "5487.TWO": {
       "name": "通泰",
       "price": 27.45,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "5488.TWO": {
@@ -9364,7 +9364,7 @@
     "5520.TWO": {
       "name": "力泰",
       "price": 82.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "5521.TW": {
@@ -9502,7 +9502,7 @@
     "5703.TWO": {
       "name": "亞都",
       "price": 13.05,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "5704.TWO": {
@@ -9574,7 +9574,7 @@
     "5906.TW": {
       "name": "台南-KY",
       "price": 37.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "5907.TW": {
@@ -10108,7 +10108,7 @@
     "6198.TWO": {
       "name": "瑞築",
       "price": 19.3,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6199.TWO": {
@@ -10174,13 +10174,13 @@
     "6210.TWO": {
       "name": "慶生",
       "price": 19.1,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6212.TWO": {
       "name": "理銘",
       "price": 35.9,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6213.TW": {
@@ -10318,7 +10318,7 @@
     "6236.TWO": {
       "name": "中湛",
       "price": 13.15,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6237.TWO": {
@@ -10738,7 +10738,7 @@
     "6482.TWO": {
       "name": "弘煜科",
       "price": 21.65,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6485.TWO": {
@@ -11230,7 +11230,7 @@
     "6649.TWO": {
       "name": "台生材",
       "price": 31.5,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6651.TWO": {
@@ -11326,7 +11326,7 @@
     "6674.TW": {
       "name": "鋐寶科技",
       "price": 18.4,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6679.TWO": {
@@ -12016,7 +12016,7 @@
     "6929.TWO": {
       "name": "佑全",
       "price": 19.6,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6931.TW": {
@@ -12094,7 +12094,7 @@
     "6961.TWO": {
       "name": "旅天下",
       "price": 39.65,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "6962.TW": {
@@ -12220,7 +12220,7 @@
     "7708.TWO": {
       "name": "全家餐飲",
       "price": 89.4,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "7709.TWO": {
@@ -12328,7 +12328,7 @@
     "7743.TWO": {
       "name": "金利食安",
       "price": 19.8,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "7744.TWO": {
@@ -12490,7 +12490,7 @@
     "7811.TWO": {
       "name": "民盛",
       "price": 74.5,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "7814.TWO": {
@@ -12778,7 +12778,7 @@
     "8084.TWO": {
       "name": "巨虹",
       "price": 5.54,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "8085.TWO": {
@@ -13378,13 +13378,13 @@
     "8482.TW": {
       "name": "商億-KY",
       "price": 46.35,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "8488.TW": {
       "name": "吉源-KY",
       "price": 7.1,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "8489.TWO": {
@@ -13426,7 +13426,7 @@
     "8917.TWO": {
       "name": "欣泰",
       "price": 52.1,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "8921.TWO": {
@@ -13438,7 +13438,7 @@
     "8923.TWO": {
       "name": "時報",
       "price": 18.0,
-      "price_date": "2026-12-30",
+      "price_date": "2026-12-31",
       "price_source": "Yahoo"
     },
     "8924.TWO": {
